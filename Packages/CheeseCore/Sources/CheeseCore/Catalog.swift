@@ -235,7 +235,7 @@ public struct GameCatalog: Sendable {
         try require(city.cheeses.count == 8 && Set(city.cheeses.map(\.key)).count == 8 &&
                     city.cheeses.allSatisfy {
                         $0.weights.count == 6 && $0.weights.allSatisfy { (0...10_000).contains($0) } &&
-                        $0.weights.reduce(0, +) == 10_000 && $0.cost >= 0 && $0.cost.rounded() == $0 &&
+                        $0.weights.reduce(0, +) == 10_000 && $0.cost >= 0 && $0.cost.rounded() == $0.cost &&
                         $0.unlock >= 0 && $0.level >= 1 && $0.incubate > 0
                     }, "City: invalid recipe.")
         try require(city.stations.count == 8 && city.farms.count == 6, "City: invalid station/farm count.")
