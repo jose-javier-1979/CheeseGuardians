@@ -1,0 +1,402 @@
+{
+  "K01.01": {
+    "domainES": "Animales",
+    "topicES": "Huellas"
+  },
+  "K01.02": {
+    "domainES": "Animales",
+    "topicES": "Hábitats"
+  },
+  "K01.03": {
+    "domainES": "Animales",
+    "topicES": "Dieta"
+  },
+  "K01.04": {
+    "domainES": "Animales",
+    "topicES": "Velocidad"
+  },
+  "K01.05": {
+    "domainES": "Animales",
+    "topicES": "Patrulla"
+  },
+  "K01.06": {
+    "domainES": "Animales",
+    "topicES": "Alcance"
+  },
+  "K01.07": {
+    "domainES": "Animales",
+    "topicES": "Manadas"
+  },
+  "K01.08": {
+    "domainES": "Animales",
+    "topicES": "Adaptación"
+  },
+  "K01.09": {
+    "domainES": "Animales",
+    "topicES": "Rescate"
+  },
+  "K01.10": {
+    "domainES": "Animales",
+    "topicES": "Conservación"
+  },
+  "K02.01": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Distancias"
+  },
+  "K02.02": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Cobertura"
+  },
+  "K02.03": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Curvas"
+  },
+  "K02.04": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Cruces"
+  },
+  "K02.05": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Radio"
+  },
+  "K02.06": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Intersecciones"
+  },
+  "K02.07": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Armadura"
+  },
+  "K02.08": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Reparación"
+  },
+  "K02.09": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Redundancia"
+  },
+  "K02.10": {
+    "domainES": "Ingeniería defensiva",
+    "topicES": "Fortificación"
+  },
+  "K03.01": {
+    "domainES": "Tecnología",
+    "topicES": "Sensores"
+  },
+  "K03.02": {
+    "domainES": "Tecnología",
+    "topicES": "Señales"
+  },
+  "K03.03": {
+    "domainES": "Tecnología",
+    "topicES": "Detección"
+  },
+  "K03.04": {
+    "domainES": "Tecnología",
+    "topicES": "Robótica"
+  },
+  "K03.05": {
+    "domainES": "Tecnología",
+    "topicES": "Drones"
+  },
+  "K03.06": {
+    "domainES": "Tecnología",
+    "topicES": "Alimentación"
+  },
+  "K03.07": {
+    "domainES": "Tecnología",
+    "topicES": "Capacidad"
+  },
+  "K03.08": {
+    "domainES": "Tecnología",
+    "topicES": "Latencia"
+  },
+  "K03.09": {
+    "domainES": "Tecnología",
+    "topicES": "Automatización"
+  },
+  "K03.10": {
+    "domainES": "Tecnología",
+    "topicES": "Telemetría"
+  },
+  "K04.01": {
+    "domainES": "Estrategia militar",
+    "topicES": "Observación"
+  },
+  "K04.02": {
+    "domainES": "Estrategia militar",
+    "topicES": "Reserva"
+  },
+  "K04.03": {
+    "domainES": "Estrategia militar",
+    "topicES": "Líneas"
+  },
+  "K04.04": {
+    "domainES": "Estrategia militar",
+    "topicES": "Prioridad"
+  },
+  "K04.05": {
+    "domainES": "Estrategia militar",
+    "topicES": "Flancos"
+  },
+  "K04.06": {
+    "domainES": "Estrategia militar",
+    "topicES": "Escolta"
+  },
+  "K04.07": {
+    "domainES": "Estrategia militar",
+    "topicES": "Retirada"
+  },
+  "K04.08": {
+    "domainES": "Estrategia militar",
+    "topicES": "Relevo"
+  },
+  "K04.09": {
+    "domainES": "Estrategia militar",
+    "topicES": "Coordinación"
+  },
+  "K04.10": {
+    "domainES": "Estrategia militar",
+    "topicES": "Defensa del nido"
+  },
+  "K05.01": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Agua"
+  },
+  "K05.02": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Temperatura"
+  },
+  "K05.03": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Corrientes"
+  },
+  "K05.04": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Presión"
+  },
+  "K05.05": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Densidad"
+  },
+  "K05.06": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Sonido"
+  },
+  "K05.07": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Luz"
+  },
+  "K05.08": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Hielo"
+  },
+  "K05.09": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Clima"
+  },
+  "K05.10": {
+    "domainES": "Ciencias naturales",
+    "topicES": "Ecosistemas"
+  },
+  "K06.01": {
+    "domainES": "Energías elementales",
+    "topicES": "Carga"
+  },
+  "K06.02": {
+    "domainES": "Energías elementales",
+    "topicES": "Consumo"
+  },
+  "K06.03": {
+    "domainES": "Energías elementales",
+    "topicES": "Regeneración"
+  },
+  "K06.04": {
+    "domainES": "Energías elementales",
+    "topicES": "Batería"
+  },
+  "K06.05": {
+    "domainES": "Energías elementales",
+    "topicES": "Recarga"
+  },
+  "K06.06": {
+    "domainES": "Energías elementales",
+    "topicES": "Calor"
+  },
+  "K06.07": {
+    "domainES": "Energías elementales",
+    "topicES": "Electricidad"
+  },
+  "K06.08": {
+    "domainES": "Energías elementales",
+    "topicES": "Gravedad"
+  },
+  "K06.09": {
+    "domainES": "Energías elementales",
+    "topicES": "Conversión"
+  },
+  "K06.10": {
+    "domainES": "Energías elementales",
+    "topicES": "Eficiencia"
+  },
+  "K07.01": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Bienestar"
+  },
+  "K07.02": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Descanso"
+  },
+  "K07.03": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Observación"
+  },
+  "K07.04": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Hidratación"
+  },
+  "K07.05": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Cuidados"
+  },
+  "K07.06": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Prevención"
+  },
+  "K07.07": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Recuperación"
+  },
+  "K07.08": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Vínculo"
+  },
+  "K07.09": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Entorno"
+  },
+  "K07.10": {
+    "domainES": "Medicina veterinaria",
+    "topicES": "Ayuda profesional"
+  },
+  "K08.01": {
+    "domainES": "Genética",
+    "topicES": "Variación"
+  },
+  "K08.02": {
+    "domainES": "Genética",
+    "topicES": "Rasgo"
+  },
+  "K08.03": {
+    "domainES": "Genética",
+    "topicES": "Fenotipo"
+  },
+  "K08.04": {
+    "domainES": "Genética",
+    "topicES": "Herencia"
+  },
+  "K08.05": {
+    "domainES": "Genética",
+    "topicES": "Diversidad"
+  },
+  "K08.06": {
+    "domainES": "Genética",
+    "topicES": "Parentesco"
+  },
+  "K08.07": {
+    "domainES": "Genética",
+    "topicES": "Combinaciones"
+  },
+  "K08.08": {
+    "domainES": "Genética",
+    "topicES": "Probabilidad"
+  },
+  "K08.09": {
+    "domainES": "Genética",
+    "topicES": "Ambiente"
+  },
+  "K08.10": {
+    "domainES": "Genética",
+    "topicES": "Conservación"
+  },
+  "K09.01": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Lectura del campo"
+  },
+  "K09.02": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Tiempo de llegada"
+  },
+  "K09.03": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Coste de oportunidad"
+  },
+  "K09.04": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Amenazas"
+  },
+  "K09.05": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Distracción"
+  },
+  "K09.06": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Interceptación"
+  },
+  "K09.07": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Economía de oleada"
+  },
+  "K09.08": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Cambio de misión"
+  },
+  "K09.09": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Contramedidas"
+  },
+  "K09.10": {
+    "domainES": "Inteligencia táctica",
+    "topicES": "Revisión de partida"
+  },
+  "K10.01": {
+    "domainES": "Exploración",
+    "topicES": "Orientación"
+  },
+  "K10.02": {
+    "domainES": "Exploración",
+    "topicES": "Escala"
+  },
+  "K10.03": {
+    "domainES": "Exploración",
+    "topicES": "Mapa"
+  },
+  "K10.04": {
+    "domainES": "Exploración",
+    "topicES": "Coordenadas"
+  },
+  "K10.05": {
+    "domainES": "Exploración",
+    "topicES": "Atajos"
+  },
+  "K10.06": {
+    "domainES": "Exploración",
+    "topicES": "Biomas"
+  },
+  "K10.07": {
+    "domainES": "Exploración",
+    "topicES": "Islas"
+  },
+  "K10.08": {
+    "domainES": "Exploración",
+    "topicES": "Expediciones"
+  },
+  "K10.09": {
+    "domainES": "Exploración",
+    "topicES": "Rutas seguras"
+  },
+  "K10.10": {
+    "domainES": "Exploración",
+    "topicES": "Descubrimientos"
+  }
+}

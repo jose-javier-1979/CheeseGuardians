@@ -1,0 +1,2216 @@
+{
+  "config": {
+    "schema": 1.0,
+    "patrol": 1.6,
+    "dt": 0.05,
+    "cap": 100.0,
+    "pearls": 290.0,
+    "energy": 35.0,
+    "regen": 1.0,
+    "bonus": 8.0,
+    "eggs": 3.0,
+    "recovery": 25.0,
+    "waitTicks": 60.0,
+    "rescue": 12.0,
+    "maxUnits": 6.0,
+    "maxSpecies": 2.0,
+    "refund": 0.6
+  },
+  "powers": {
+    "Calm": {
+      "cost": 25.0,
+      "cd": 24.0,
+      "duration": 6.0,
+      "slow": 0.45
+    },
+    "Echo": {
+      "cost": 18.0,
+      "cd": 18.0,
+      "duration": 8.0,
+      "D": 18.0,
+      "R": 28.0
+    },
+    "Surge": {
+      "cost": 35.0,
+      "cd": 32.0,
+      "duration": 8.0,
+      "V": 1.35,
+      "freq": 1.25
+    }
+  },
+  "nest": [
+    86,
+    0
+  ],
+  "paths": {
+    "A": [
+      [
+        -100,
+        -50
+      ],
+      [
+        -75,
+        -50
+      ],
+      [
+        -52,
+        -30
+      ],
+      [
+        -26,
+        -43
+      ],
+      [
+        1,
+        -24
+      ],
+      [
+        28,
+        -24
+      ],
+      [
+        48,
+        -8
+      ],
+      [
+        65,
+        0
+      ],
+      [
+        86,
+        0
+      ]
+    ],
+    "B": [
+      [
+        -100,
+        48
+      ],
+      [
+        -70,
+        48
+      ],
+      [
+        -48,
+        27
+      ],
+      [
+        -22,
+        44
+      ],
+      [
+        6,
+        34
+      ],
+      [
+        32,
+        20
+      ],
+      [
+        49,
+        8
+      ],
+      [
+        65,
+        0
+      ],
+      [
+        86,
+        0
+      ]
+    ]
+  },
+  "width": 9,
+  "slots": [
+    [
+      83,
+      -3
+    ],
+    [
+      89,
+      0
+    ],
+    [
+      83,
+      3
+    ]
+  ],
+  "currents": {
+    "A": {
+      "wave": 12.0,
+      "segment": 5.0,
+      "mult": 1.15
+    },
+    "B": {
+      "wave": 8.0,
+      "segment": 5.0,
+      "mult": 1.2
+    }
+  },
+  "classicAnchors": {
+    "S01": [
+      -74,
+      -27
+    ],
+    "S02": [
+      -43,
+      -9
+    ],
+    "S03": [
+      -18,
+      -23
+    ],
+    "S04": [
+      12,
+      -5
+    ],
+    "S05": [
+      38,
+      -6
+    ],
+    "S06": [
+      66,
+      -19
+    ],
+    "S07": [
+      -74,
+      24
+    ],
+    "S08": [
+      -46,
+      8
+    ],
+    "S09": [
+      -18,
+      20
+    ],
+    "S10": [
+      12,
+      13
+    ],
+    "S11": [
+      40,
+      26
+    ],
+    "S12": [
+      66,
+      19
+    ]
+  },
+  "enemies": {
+    "A": {
+      "en": "Sand Scuttler",
+      "es": "Cangrejo rastrero",
+      "hp": 34,
+      "speed": 10.0,
+      "escapeMultiplier": 1.08,
+      "armor": 0.0,
+      "reward": 9,
+      "traitES": "básico",
+      "model": "A_I.usdz"
+    },
+    "B": {
+      "en": "Needle Eel",
+      "es": "Anguila aguja",
+      "hp": 25,
+      "speed": 19.0,
+      "escapeMultiplier": 1.15,
+      "armor": 0.0,
+      "reward": 10,
+      "traitES": "rápida",
+      "model": "B_I.usdz"
+    },
+    "C": {
+      "en": "Shell Raider",
+      "es": "Cangrejo coraza",
+      "hp": 130,
+      "speed": 7.5,
+      "escapeMultiplier": 1.0,
+      "armor": 0.35,
+      "reward": 21,
+      "traitES": "resistente",
+      "model": "C_I.usdz"
+    },
+    "D": {
+      "en": "Ink Sneak",
+      "es": "Sepia sigilosa",
+      "hp": 64,
+      "speed": 12.0,
+      "escapeMultiplier": 1.12,
+      "armor": 0.0,
+      "reward": 16,
+      "traitES": "ocultación",
+      "model": "D_I.usdz"
+    },
+    "E": {
+      "en": "Swarm Shrimp",
+      "es": "Camarón de enjambre",
+      "hp": 22,
+      "speed": 14.0,
+      "escapeMultiplier": 1.1,
+      "armor": 0.0,
+      "reward": 6,
+      "traitES": "pequeños grupos",
+      "model": "E_I.usdz"
+    },
+    "F": {
+      "en": "Abyss Hunter",
+      "es": "Cazador abisal",
+      "hp": 375,
+      "speed": 8.5,
+      "escapeMultiplier": 1.06,
+      "armor": 0.15,
+      "reward": 50,
+      "traitES": "élite, inmovilización reducida",
+      "model": "F_I.usdz"
+    },
+    "G": {
+      "en": "Reef Leviathan",
+      "es": "Leviatán del arrecife",
+      "hp": 1150,
+      "speed": 6.8,
+      "escapeMultiplier": 1.02,
+      "armor": 0.25,
+      "reward": 150,
+      "traitES": "jefe, resistencia a slow e inmovilización",
+      "model": "G_I.usdz"
+    }
+  },
+  "waves": [
+    {
+      "n": 1,
+      "es": "Primeras burbujas",
+      "en": "First bubbles",
+      "A": "A7",
+      "B": "",
+      "interval": 2.0,
+      "bonus": 25,
+      "focusES": "aprender patrulla y compra",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 80,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 120,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 160,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 200,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 240,
+          "lane": "A",
+          "enemy": "A"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "es": "Grieta del sur",
+      "en": "Southern rift",
+      "A": "A5",
+      "B": "A5",
+      "interval": 1.8,
+      "bonus": 30,
+      "focusES": "cobertura en dos rutas",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 36,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 72,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 76,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 108,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 112,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 144,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 148,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 184,
+          "lane": "B",
+          "enemy": "A"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "es": "Agujas en el agua",
+      "en": "Needle current",
+      "A": "B5 A4",
+      "B": "A4",
+      "interval": 1.4,
+      "bonus": 35,
+      "focusES": "primeros rápidos",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 28,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 56,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 68,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 84,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 96,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 112,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 124,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 140,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 168,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 196,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 224,
+          "lane": "A",
+          "enemy": "A"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "es": "Banco invasor",
+      "en": "Swarm crossing",
+      "A": "E12",
+      "B": "A6 E6",
+      "interval": 1.2,
+      "bonus": 40,
+      "focusES": "ataques en área",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 7,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 14,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 21,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 28,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 35,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 42,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 49,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 56,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 63,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 64,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 70,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 77,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 88,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 112,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 136,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 160,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 184,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 191,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 198,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 205,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 212,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 219,
+          "lane": "B",
+          "enemy": "E"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "es": "Corazas",
+      "en": "Shell approach",
+      "A": "C2 A6",
+      "B": "B5",
+      "interval": 1.6,
+      "bonus": 48,
+      "focusES": "daño concentrado",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 32,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 64,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 72,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 96,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 104,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 128,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 136,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 160,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 168,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 192,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 224,
+          "lane": "A",
+          "enemy": "A"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "es": "Marea de tinta",
+      "en": "Ink tide",
+      "A": "D4 A4",
+      "B": "E10 D2",
+      "interval": 1.4,
+      "bonus": 55,
+      "focusES": "lectura de sigilo y sonar",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 28,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 47,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 54,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 56,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 61,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 68,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 75,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 82,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 84,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 89,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 96,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 103,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 112,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 131,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 140,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 159,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 168,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 196,
+          "lane": "A",
+          "enemy": "A"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "es": "Cazador del norte",
+      "en": "Northern hunter",
+      "A": "A4 F1 C2",
+      "B": "B6 E6",
+      "interval": 1.35,
+      "bonus": 65,
+      "focusES": "primer élite; conservar energía",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 27,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 54,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 67,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 81,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 94,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 108,
+          "lane": "A",
+          "enemy": "F"
+        },
+        {
+          "tick": 121,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 135,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 148,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 162,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 175,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 202,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 209,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 216,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 223,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 230,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 237,
+          "lane": "B",
+          "enemy": "E"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "es": "Corriente rebelde",
+      "en": "Rogue current",
+      "A": "C3 E10",
+      "B": "B9 D2",
+      "interval": 1.15,
+      "bonus": 70,
+      "focusES": "corriente sur y movilidad",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 23,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 46,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 63,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 69,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 76,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 83,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 86,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 90,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 97,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 104,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 109,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 111,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 118,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 125,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 132,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 132,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 155,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 178,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 201,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 224,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 247,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 270,
+          "lane": "B",
+          "enemy": "D"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "es": "Doble infiltración",
+      "en": "Twin infiltration",
+      "A": "D5 B7",
+      "B": "D5 A5",
+      "interval": 1.05,
+      "bonus": 75,
+      "focusES": "amenazas de ocultación",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 21,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 42,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 61,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 63,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 82,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 84,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 103,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 105,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 124,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 126,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 145,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 147,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 166,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 168,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 187,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 189,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 208,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 210,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 229,
+          "lane": "B",
+          "enemy": "A"
+        },
+        {
+          "tick": 231,
+          "lane": "A",
+          "enemy": "B"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "es": "Asedio de coral",
+      "en": "Coral siege",
+      "A": "C5 E10",
+      "B": "C4 B7",
+      "interval": 1.15,
+      "bonus": 85,
+      "focusES": "mejoras de daño y cobertura",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 23,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 46,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 63,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 69,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 86,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 92,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 109,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 115,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 122,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 129,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 132,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 136,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 143,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 150,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 155,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 157,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 164,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 171,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 178,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 178,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 201,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 224,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 247,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 270,
+          "lane": "B",
+          "enemy": "B"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "es": "Profundidades",
+      "en": "From the depths",
+      "A": "F1 A6 D3",
+      "B": "C4 B8",
+      "interval": 1.05,
+      "bonus": 95,
+      "focusES": "segundo élite y presión sur",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "F"
+        },
+        {
+          "tick": 21,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 42,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 61,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 63,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 82,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 84,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 103,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 105,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 124,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 126,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 145,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 147,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 166,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 168,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 187,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 189,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 208,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 229,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 250,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 271,
+          "lane": "B",
+          "enemy": "B"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "es": "Dos corrientes",
+      "en": "Crosscurrents",
+      "A": "B10 E12",
+      "B": "D6 C3 E8",
+      "interval": 0.95,
+      "bonus": 100,
+      "focusES": "dos corrientes activas",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 19,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 38,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 57,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 59,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 76,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 78,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 95,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 97,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 114,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 116,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 133,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 135,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 152,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 154,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 171,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 173,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 190,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 192,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 197,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 204,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 211,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 211,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 218,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 218,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 225,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 225,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 232,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 232,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 239,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 239,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 246,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 246,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 253,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 253,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 260,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 260,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 267,
+          "lane": "A",
+          "enemy": "E"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "es": "Asalto del arrecife",
+      "en": "Reef assault",
+      "A": "C6 B9",
+      "B": "C5 D6 E8",
+      "interval": 0.9,
+      "bonus": 110,
+      "focusES": "presión mixta",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 18,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 36,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 54,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 58,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 72,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 76,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 90,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 94,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 108,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 112,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 126,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 130,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 144,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 148,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 162,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 166,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 180,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 184,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 198,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 202,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 216,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 220,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 234,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 238,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 245,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 252,
+          "lane": "A",
+          "enemy": "B"
+        },
+        {
+          "tick": 252,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 259,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 266,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 273,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 280,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 287,
+          "lane": "B",
+          "enemy": "E"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "es": "Última patrulla",
+      "en": "Last patrol",
+      "A": "F1 C5 E12",
+      "B": "B12 D6 C3",
+      "interval": 0.9,
+      "bonus": 120,
+      "focusES": "refuerzo élite, máxima simultaneidad",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "F"
+        },
+        {
+          "tick": 18,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 36,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 54,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 58,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 72,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 76,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 90,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 94,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 108,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 112,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 115,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 122,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 129,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 130,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 136,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 143,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 148,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 150,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 157,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 164,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 166,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 171,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 178,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 184,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 185,
+          "lane": "A",
+          "enemy": "E"
+        },
+        {
+          "tick": 202,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 220,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 238,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 256,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 274,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 292,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 310,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 328,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 346,
+          "lane": "B",
+          "enemy": "D"
+        },
+        {
+          "tick": 364,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 382,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 400,
+          "lane": "B",
+          "enemy": "C"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "es": "Leviatán",
+      "en": "The Leviathan",
+      "A": "A5 C3 G1 D4",
+      "B": "B10 E12 C4",
+      "interval": 1.0,
+      "bonus": 150,
+      "focusES": "jefe, desvíos y rescate final",
+      "events": [
+        {
+          "tick": 0,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 20,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 40,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 60,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 60,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 80,
+          "lane": "A",
+          "enemy": "A"
+        },
+        {
+          "tick": 80,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 100,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 100,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 120,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 120,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 140,
+          "lane": "A",
+          "enemy": "C"
+        },
+        {
+          "tick": 140,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 160,
+          "lane": "A",
+          "enemy": "G"
+        },
+        {
+          "tick": 160,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 180,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 180,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 200,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 200,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 220,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 220,
+          "lane": "B",
+          "enemy": "B"
+        },
+        {
+          "tick": 240,
+          "lane": "A",
+          "enemy": "D"
+        },
+        {
+          "tick": 240,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 247,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 254,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 261,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 268,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 275,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 282,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 289,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 296,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 303,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 310,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 317,
+          "lane": "B",
+          "enemy": "E"
+        },
+        {
+          "tick": 337,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 357,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 377,
+          "lane": "B",
+          "enemy": "C"
+        },
+        {
+          "tick": 397,
+          "lane": "B",
+          "enemy": "C"
+        }
+      ]
+    }
+  ]
+}

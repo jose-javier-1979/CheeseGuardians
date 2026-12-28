@@ -1,0 +1,2822 @@
+{
+  "start": {
+    "pearls": 1000,
+    "energy": 100,
+    "eggs": 3
+  },
+  "loadout": [
+    "G11",
+    "G09",
+    "G06",
+    "G13",
+    "G19",
+    "G30",
+    "S01",
+    "S10",
+    "S19",
+    "S24",
+    "P07",
+    "P24",
+    "P09",
+    "T08",
+    "T09",
+    "R05",
+    "R01",
+    "H02"
+  ],
+  "items": {
+    "G01": {
+      "id": "G01",
+      "key": "Lion",
+      "es": "León",
+      "en": "Lion",
+      "effectES": "Rugido, cada tercer golpe mejora daño aliado 12% en radio 10 durante 3 s",
+      "cost": 160,
+      "currency": "pearls",
+      "damage": 24.0,
+      "radius": 28.0,
+      "interval": 1.3,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 24.0,
+          "R": 28.0,
+          "T": 1.3,
+          "cost": 160,
+          "model": null
+        },
+        "II": {
+          "D": 32.4,
+          "R": 30.8,
+          "T": 1.3,
+          "cost": 128,
+          "model": null
+        },
+        "A": {
+          "D": 45.36,
+          "R": 30.8,
+          "T": 1.3,
+          "cost": 224,
+          "model": null
+        },
+        "B": {
+          "D": 32.4,
+          "R": 36.96,
+          "T": 1.083333,
+          "cost": 224,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Every third hit boosts allied damage by 12% within 10 units for 3 s."
+    },
+    "G02": {
+      "id": "G02",
+      "key": "Tiger",
+      "es": "Tigre",
+      "en": "Tiger",
+      "effectES": "Salto al más rápido, +40% al primer impacto por objetivo",
+      "cost": 165,
+      "currency": "pearls",
+      "damage": 28.0,
+      "radius": 27.0,
+      "interval": 1.4,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 28.0,
+          "R": 27.0,
+          "T": 1.4,
+          "cost": 165,
+          "model": null
+        },
+        "II": {
+          "D": 37.8,
+          "R": 29.7,
+          "T": 1.4,
+          "cost": 132,
+          "model": null
+        },
+        "A": {
+          "D": 52.92,
+          "R": 29.7,
+          "T": 1.4,
+          "cost": 231,
+          "model": null
+        },
+        "B": {
+          "D": 37.8,
+          "R": 35.64,
+          "T": 1.166667,
+          "cost": 231,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Leaps at the fastest enemy. The first hit on each target deals 40% more damage."
+    },
+    "G03": {
+      "id": "G03",
+      "key": "Gorilla",
+      "es": "Gorila",
+      "en": "Gorilla",
+      "effectES": "Golpe de suelo a tres objetivos en radio 6, secundarios al 50%",
+      "cost": 185,
+      "currency": "pearls",
+      "damage": 35.0,
+      "radius": 24.0,
+      "interval": 1.8,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 35.0,
+          "R": 24.0,
+          "T": 1.8,
+          "cost": 185,
+          "model": null
+        },
+        "II": {
+          "D": 47.25,
+          "R": 26.4,
+          "T": 1.8,
+          "cost": 148,
+          "model": null
+        },
+        "A": {
+          "D": 66.15,
+          "R": 26.4,
+          "T": 1.8,
+          "cost": 259,
+          "model": null
+        },
+        "B": {
+          "D": 47.25,
+          "R": 31.68,
+          "T": 1.5,
+          "cost": 259,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Slams up to three targets within 6 units. Secondary targets take half damage."
+    },
+    "G04": {
+      "id": "G04",
+      "key": "Rhino",
+      "es": "Rinoceronte",
+      "en": "Rhino",
+      "effectES": "Carga en línea, empuja 3 studs a dos rivales cada 6 s",
+      "cost": 190,
+      "currency": "pearls",
+      "damage": 38.0,
+      "radius": 32.0,
+      "interval": 2.0,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 38.0,
+          "R": 32.0,
+          "T": 2.0,
+          "cost": 190,
+          "model": null
+        },
+        "II": {
+          "D": 51.3,
+          "R": 35.2,
+          "T": 2.0,
+          "cost": 152,
+          "model": null
+        },
+        "A": {
+          "D": 71.82,
+          "R": 35.2,
+          "T": 2.0,
+          "cost": 266,
+          "model": null
+        },
+        "B": {
+          "D": 51.3,
+          "R": 42.24,
+          "T": 1.666667,
+          "cost": 266,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Charges every 6 s, pushing two enemies back 3 units."
+    },
+    "G05": {
+      "id": "G05",
+      "key": "Elephant",
+      "es": "Elefante",
+      "en": "Elephant",
+      "effectES": "Chorro, ralentiza 25% durante 2 s en cono de 45 grados",
+      "cost": 200,
+      "currency": "pearls",
+      "damage": 26.0,
+      "radius": 26.0,
+      "interval": 1.6,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 26.0,
+          "R": 26.0,
+          "T": 1.6,
+          "cost": 200,
+          "model": null
+        },
+        "II": {
+          "D": 35.1,
+          "R": 28.6,
+          "T": 1.6,
+          "cost": 160,
+          "model": null
+        },
+        "A": {
+          "D": 49.14,
+          "R": 28.6,
+          "T": 1.6,
+          "cost": 280,
+          "model": null
+        },
+        "B": {
+          "D": 35.1,
+          "R": 34.32,
+          "T": 1.333333,
+          "cost": 280,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "A 45° jet slows enemies by 25% for 2 s."
+    },
+    "G06": {
+      "id": "G06",
+      "key": "Wolf",
+      "es": "Lobo",
+      "en": "Wolf",
+      "effectES": "Marca presa 3 s, segundo atacante causa 12% adicional",
+      "cost": 130,
+      "currency": "pearls",
+      "damage": 14.0,
+      "radius": 32.0,
+      "interval": 0.9,
+      "medium": "land",
+      "family": "land",
+      "forms": {
+        "I": {
+          "D": 14.0,
+          "R": 32.0,
+          "T": 0.9,
+          "cost": 130,
+          "model": null
+        },
+        "II": {
+          "D": 18.9,
+          "R": 35.2,
+          "T": 0.9,
+          "cost": 104,
+          "model": null
+        },
+        "A": {
+          "D": 26.46,
+          "R": 35.2,
+          "T": 0.9,
+          "cost": 182,
+          "model": null
+        },
+        "B": {
+          "D": 18.9,
+          "R": 42.24,
+          "T": 0.75,
+          "cost": 182,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Marks prey for 3 s. A second attacker deals 12% more damage."
+    },
+    "G07": {
+      "id": "G07",
+      "key": "Shark",
+      "es": "Tiburón",
+      "en": "Shark",
+      "effectES": "Mordisco al portador, especializar en perforación o rescate",
+      "cost": 180,
+      "currency": "pearls",
+      "damage": 30.0,
+      "radius": 30.0,
+      "interval": 1.5,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 1,
+          "D": 30.0,
+          "T": 1.5,
+          "R": 30.0,
+          "V": 20.0,
+          "L": 5.0,
+          "cost": 180,
+          "model": "Shark_I.usdz"
+        },
+        "II": {
+          "cap": 1,
+          "D": 47.0,
+          "T": 1.4,
+          "R": 33.0,
+          "V": 23.0,
+          "L": 5.0,
+          "cost": 160,
+          "model": "Shark_II.usdz"
+        },
+        "A": {
+          "cap": 1,
+          "D": 88.0,
+          "T": 1.5,
+          "R": 33.0,
+          "V": 23.0,
+          "L": 5.0,
+          "pierce": 0.6,
+          "cost": 270,
+          "model": "Shark_A.usdz"
+        },
+        "B": {
+          "cap": 1,
+          "D": 48.0,
+          "T": 1.15,
+          "R": 42.0,
+          "V": 34.0,
+          "L": 5.0,
+          "carrier": 1.6,
+          "cost": 270,
+          "model": "Shark_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Bites egg carriers. Specialise in armour piercing or rescue."
+    },
+    "G08": {
+      "id": "G08",
+      "key": "Octopus",
+      "es": "Pulpo",
+      "en": "Octopus",
+      "effectES": "Tres blancos en radio 6, ramas detección o aturdimiento",
+      "cost": 160,
+      "currency": "pearls",
+      "damage": 13.0,
+      "radius": 27.0,
+      "interval": 1.35,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 3.0,
+          "D": 13.0,
+          "T": 1.35,
+          "R": 27.0,
+          "V": 16.0,
+          "L": 9.0,
+          "area": 6.0,
+          "cost": 160,
+          "model": "Octopus_I.usdz"
+        },
+        "II": {
+          "cap": 4.0,
+          "D": 21.0,
+          "T": 1.25,
+          "R": 30.0,
+          "V": 16.0,
+          "L": 9.0,
+          "area": 6.0,
+          "cost": 145,
+          "model": "Octopus_II.usdz"
+        },
+        "A": {
+          "cap": 5.0,
+          "D": 24.0,
+          "T": 1.2,
+          "R": 30.0,
+          "V": 16.0,
+          "L": 9.0,
+          "area": 9.0,
+          "reveal": 4.0,
+          "cost": 250,
+          "model": "Octopus_A.usdz"
+        },
+        "B": {
+          "cap": 5.0,
+          "D": 32.0,
+          "T": 1.25,
+          "R": 30.0,
+          "V": 16.0,
+          "L": 9.0,
+          "area": 6.0,
+          "stun": 0.75,
+          "stunCD": 5.0,
+          "cost": 250,
+          "model": "Octopus_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Hits three within 6 units. Choose detection or stun."
+    },
+    "G09": {
+      "id": "G09",
+      "key": "Turtle",
+      "es": "Tortuga",
+      "en": "Turtle",
+      "effectES": "Aura de 13, reduce velocidad del portador 25%",
+      "cost": 140,
+      "currency": "pearls",
+      "damage": 16.0,
+      "radius": 24.0,
+      "interval": 1.6,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 1,
+          "D": 16.0,
+          "T": 1.6,
+          "R": 24.0,
+          "V": 11.0,
+          "L": 6.0,
+          "aura": 13.0,
+          "eggSlow": 0.25,
+          "cost": 140,
+          "model": "Turtle_I.usdz"
+        },
+        "II": {
+          "cap": 1,
+          "D": 26.0,
+          "T": 1.5,
+          "R": 27.0,
+          "V": 11.0,
+          "L": 6.0,
+          "aura": 17.0,
+          "eggSlow": 0.3,
+          "cost": 120,
+          "model": "Turtle_II.usdz"
+        },
+        "A": {
+          "cap": 1,
+          "D": 32.0,
+          "T": 1.5,
+          "R": 27.0,
+          "V": 11.0,
+          "L": 6.0,
+          "aura": 22.0,
+          "eggSlow": 0.45,
+          "cost": 215,
+          "model": "Turtle_A.usdz"
+        },
+        "B": {
+          "cap": 1,
+          "D": 48.0,
+          "T": 1.3,
+          "R": 31.0,
+          "V": 11.0,
+          "L": 8.0,
+          "aura": 17.0,
+          "eggSlow": 0.3,
+          "elite": 1.5,
+          "cost": 215,
+          "model": "Turtle_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Slows carriers by 25% within 13 units."
+    },
+    "G10": {
+      "id": "G10",
+      "key": "Pufferfish",
+      "es": "Pez globo",
+      "en": "Pufferfish",
+      "effectES": "Púas contra cuatro en radio 7, ramas expansión o bloqueo",
+      "cost": 125,
+      "currency": "pearls",
+      "damage": 11.0,
+      "radius": 24.0,
+      "interval": 1.5,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 4.0,
+          "D": 11.0,
+          "T": 1.5,
+          "R": 24.0,
+          "V": 12.0,
+          "L": 8.0,
+          "area": 7.0,
+          "cost": 125,
+          "model": "Pufferfish_I.usdz"
+        },
+        "II": {
+          "cap": 5.0,
+          "D": 18.0,
+          "T": 1.4,
+          "R": 28.0,
+          "V": 12.0,
+          "L": 8.0,
+          "area": 8.0,
+          "cost": 110,
+          "model": "Pufferfish_II.usdz"
+        },
+        "A": {
+          "cap": 7.0,
+          "D": 28.0,
+          "T": 1.25,
+          "R": 28.0,
+          "V": 12.0,
+          "L": 8.0,
+          "area": 10.0,
+          "cost": 205,
+          "model": "Pufferfish_A.usdz"
+        },
+        "B": {
+          "cap": 5.0,
+          "D": 20.0,
+          "T": 1.4,
+          "R": 28.0,
+          "V": 12.0,
+          "L": 8.0,
+          "area": 8.0,
+          "aura": 12.0,
+          "block": 0.35,
+          "cost": 205,
+          "model": "Pufferfish_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Hits four enemies within 7 units. Expand the attack or block the route."
+    },
+    "G11": {
+      "id": "G11",
+      "key": "Swordfish",
+      "es": "Pez espada",
+      "en": "Swordfish",
+      "effectES": "Dos en línea, segundo al 50%, ramas penetración o intercepción",
+      "cost": 150,
+      "currency": "pearls",
+      "damage": 15.0,
+      "radius": 34.0,
+      "interval": 1.0,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 2.0,
+          "D": 15.0,
+          "T": 1.0,
+          "R": 34.0,
+          "V": 28.0,
+          "L": 6.0,
+          "line": 0.5,
+          "cost": 150,
+          "model": "Swordfish_I.usdz"
+        },
+        "II": {
+          "cap": 3.0,
+          "D": 24.0,
+          "T": 0.95,
+          "R": 38.0,
+          "V": 31.0,
+          "L": 6.0,
+          "line": 0.6,
+          "cost": 125,
+          "model": "Swordfish_II.usdz"
+        },
+        "A": {
+          "cap": 4.0,
+          "D": 39.0,
+          "T": 0.9,
+          "R": 38.0,
+          "V": 31.0,
+          "L": 6.0,
+          "line": 0.65,
+          "cost": 235,
+          "model": "Swordfish_A.usdz"
+        },
+        "B": {
+          "cap": 3.0,
+          "D": 25.0,
+          "T": 0.75,
+          "R": 46.0,
+          "V": 40.0,
+          "L": 8.0,
+          "line": 0.6,
+          "carrierSlow": 0.2,
+          "duration": 2.0,
+          "cost": 235,
+          "model": "Swordfish_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Hits two enemies in line. The second takes half damage. Choose piercing or interception."
+    },
+    "G12": {
+      "id": "G12",
+      "key": "Seahorse",
+      "es": "Caballito de mar",
+      "en": "Seahorse",
+      "effectES": "Frena 20% durante 2 s, ramas apoyo o abanico",
+      "cost": 120,
+      "currency": "pearls",
+      "damage": 6.0,
+      "radius": 28.0,
+      "interval": 1.2,
+      "medium": "water",
+      "family": "sea",
+      "forms": {
+        "I": {
+          "cap": 1,
+          "D": 6.0,
+          "T": 1.2,
+          "R": 28.0,
+          "V": 18.0,
+          "L": 12.0,
+          "slow": 0.2,
+          "duration": 2.0,
+          "cost": 120,
+          "model": "Seahorse_I.usdz"
+        },
+        "II": {
+          "cap": 1,
+          "D": 9.0,
+          "T": 1.1,
+          "R": 32.0,
+          "V": 18.0,
+          "L": 12.0,
+          "slow": 0.3,
+          "duration": 2.5,
+          "cost": 105,
+          "model": "Seahorse_II.usdz"
+        },
+        "A": {
+          "cap": 1,
+          "D": 14.0,
+          "T": 1.1,
+          "R": 32.0,
+          "V": 18.0,
+          "L": 12.0,
+          "slow": 0.3,
+          "duration": 2.5,
+          "support": 20.0,
+          "cost": 195,
+          "model": "Seahorse_A.usdz"
+        },
+        "B": {
+          "cap": 3.0,
+          "D": 13.0,
+          "T": 1.0,
+          "R": 32.0,
+          "V": 18.0,
+          "L": 12.0,
+          "slow": 0.4,
+          "duration": 3.0,
+          "area": 6.0,
+          "cost": 195,
+          "model": "Seahorse_B.usdz"
+        }
+      },
+      "source": "Reef",
+      "effectEN": "Slows by 20% for 2 s. Choose support or a spread attack."
+    },
+    "G13": {
+      "id": "G13",
+      "key": "Eagle",
+      "es": "Águila",
+      "en": "Eagle",
+      "effectES": "Picado sobre élite, ignora 20% de armadura",
+      "cost": 175,
+      "currency": "pearls",
+      "damage": 32.0,
+      "radius": 40.0,
+      "interval": 1.8,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 32.0,
+          "R": 40.0,
+          "T": 1.8,
+          "cost": 175,
+          "model": null
+        },
+        "II": {
+          "D": 43.2,
+          "R": 44.0,
+          "T": 1.8,
+          "cost": 140,
+          "model": null
+        },
+        "A": {
+          "D": 60.48,
+          "R": 44.0,
+          "T": 1.8,
+          "cost": 245,
+          "model": null
+        },
+        "B": {
+          "D": 43.2,
+          "R": 52.8,
+          "T": 1.5,
+          "cost": 245,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Dives at elite enemies, ignoring 20% of their armour."
+    },
+    "G14": {
+      "id": "G14",
+      "key": "Hawk",
+      "es": "Halcón",
+      "en": "Hawk",
+      "effectES": "Persigue fugitivos, +20% de frecuencia contra portadores",
+      "cost": 145,
+      "currency": "pearls",
+      "damage": 12.0,
+      "radius": 36.0,
+      "interval": 0.75,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 12.0,
+          "R": 36.0,
+          "T": 0.75,
+          "cost": 145,
+          "model": null
+        },
+        "II": {
+          "D": 16.2,
+          "R": 39.6,
+          "T": 0.75,
+          "cost": 116,
+          "model": null
+        },
+        "A": {
+          "D": 22.68,
+          "R": 39.6,
+          "T": 0.75,
+          "cost": 203,
+          "model": null
+        },
+        "B": {
+          "D": 16.2,
+          "R": 47.52,
+          "T": 0.625,
+          "cost": 203,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Pursues escapees. Attacks carriers 20% faster."
+    },
+    "G15": {
+      "id": "G15",
+      "key": "Owl",
+      "es": "Búho",
+      "en": "Owl",
+      "effectES": "Revela ocultos 3 s en radio 15",
+      "cost": 135,
+      "currency": "pearls",
+      "damage": 10.0,
+      "radius": 35.0,
+      "interval": 1.25,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 10.0,
+          "R": 35.0,
+          "T": 1.25,
+          "cost": 135,
+          "model": null
+        },
+        "II": {
+          "D": 13.5,
+          "R": 38.5,
+          "T": 1.25,
+          "cost": 108,
+          "model": null
+        },
+        "A": {
+          "D": 18.9,
+          "R": 38.5,
+          "T": 1.25,
+          "cost": 189,
+          "model": null
+        },
+        "B": {
+          "D": 13.5,
+          "R": 46.2,
+          "T": 1.041667,
+          "cost": 189,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Reveals hidden enemies within 15 units for 3 s."
+    },
+    "G16": {
+      "id": "G16",
+      "key": "Bat",
+      "es": "Murciélago",
+      "en": "Bat",
+      "effectES": "Eco rebota una vez al 60% en radio 8",
+      "cost": 130,
+      "currency": "pearls",
+      "damage": 9.0,
+      "radius": 26.0,
+      "interval": 0.8,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 9.0,
+          "R": 26.0,
+          "T": 0.8,
+          "cost": 130,
+          "model": null
+        },
+        "II": {
+          "D": 12.15,
+          "R": 28.6,
+          "T": 0.8,
+          "cost": 104,
+          "model": null
+        },
+        "A": {
+          "D": 17.01,
+          "R": 28.6,
+          "T": 0.8,
+          "cost": 182,
+          "model": null
+        },
+        "B": {
+          "D": 12.15,
+          "R": 34.32,
+          "T": 0.666667,
+          "cost": 182,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Echo bounces once at 60% damage within 8 units."
+    },
+    "G17": {
+      "id": "G17",
+      "key": "Condor",
+      "es": "Cóndor",
+      "en": "Condor",
+      "effectES": "Golpe al de mayor salud, +25% si supera la mitad de vida",
+      "cost": 195,
+      "currency": "pearls",
+      "damage": 40.0,
+      "radius": 44.0,
+      "interval": 2.2,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 40.0,
+          "R": 44.0,
+          "T": 2.2,
+          "cost": 195,
+          "model": null
+        },
+        "II": {
+          "D": 54.0,
+          "R": 48.4,
+          "T": 2.2,
+          "cost": 156,
+          "model": null
+        },
+        "A": {
+          "D": 75.6,
+          "R": 48.4,
+          "T": 2.2,
+          "cost": 273,
+          "model": null
+        },
+        "B": {
+          "D": 54.0,
+          "R": 58.08,
+          "T": 1.833333,
+          "cost": 273,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Hits the healthiest enemy. Deals 25% more damage above half health."
+    },
+    "G18": {
+      "id": "G18",
+      "key": "Hummingbird",
+      "es": "Colibrí",
+      "en": "Hummingbird",
+      "effectES": "Cada cinco impactos restaura 1 energía, máximo 6 por oleada",
+      "cost": 115,
+      "currency": "pearls",
+      "damage": 5.0,
+      "radius": 25.0,
+      "interval": 0.45,
+      "medium": "air",
+      "family": "air",
+      "forms": {
+        "I": {
+          "D": 5.0,
+          "R": 25.0,
+          "T": 0.45,
+          "cost": 115,
+          "model": null
+        },
+        "II": {
+          "D": 6.75,
+          "R": 27.5,
+          "T": 0.45,
+          "cost": 92,
+          "model": null
+        },
+        "A": {
+          "D": 9.45,
+          "R": 27.5,
+          "T": 0.45,
+          "cost": 161,
+          "model": null
+        },
+        "B": {
+          "D": 6.75,
+          "R": 33.0,
+          "T": 0.375,
+          "cost": 161,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Restores 1 energy every five hits, up to 6 per wave."
+    },
+    "G19": {
+      "id": "G19",
+      "key": "Dragon",
+      "es": "Dragón",
+      "en": "Dragon",
+      "effectES": "Aliento en cono, quema 4 por segundo durante 3 s",
+      "cost": 245,
+      "currency": "pearls",
+      "damage": 33.0,
+      "radius": 35.0,
+      "interval": 1.7,
+      "medium": "air",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 33.0,
+          "R": 35.0,
+          "T": 1.7,
+          "cost": 245,
+          "model": null
+        },
+        "II": {
+          "D": 44.55,
+          "R": 38.5,
+          "T": 1.7,
+          "cost": 196,
+          "model": null
+        },
+        "A": {
+          "D": 62.37,
+          "R": 38.5,
+          "T": 1.7,
+          "cost": 343,
+          "model": null
+        },
+        "B": {
+          "D": 44.55,
+          "R": 46.2,
+          "T": 1.416667,
+          "cost": 343,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Breath burns enemies in a cone for 4 damage per second over 3 s."
+    },
+    "G20": {
+      "id": "G20",
+      "key": "Phoenix",
+      "es": "Fénix",
+      "en": "Phoenix",
+      "effectES": "Cada ocho impactos deja flama de radio 6 por 4 s, 5 de daño por segundo",
+      "cost": 220,
+      "currency": "pearls",
+      "damage": 24.0,
+      "radius": 32.0,
+      "interval": 1.5,
+      "medium": "air",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 24.0,
+          "R": 32.0,
+          "T": 1.5,
+          "cost": 220,
+          "model": null
+        },
+        "II": {
+          "D": 32.4,
+          "R": 35.2,
+          "T": 1.5,
+          "cost": 176,
+          "model": null
+        },
+        "A": {
+          "D": 45.36,
+          "R": 35.2,
+          "T": 1.5,
+          "cost": 308,
+          "model": null
+        },
+        "B": {
+          "D": 32.4,
+          "R": 42.24,
+          "T": 1.25,
+          "cost": 308,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Every eight hits, leaves a flame within 6 units that deals 5 damage per second for 4 s."
+    },
+    "G21": {
+      "id": "G21",
+      "key": "Unicorn",
+      "es": "Unicornio",
+      "en": "Unicorn",
+      "effectES": "Cada 5 s limpia una ralentización aliada o restaura 8 de integridad",
+      "cost": 170,
+      "currency": "pearls",
+      "damage": 15.0,
+      "radius": 30.0,
+      "interval": 1.25,
+      "medium": "land",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 15.0,
+          "R": 30.0,
+          "T": 1.25,
+          "cost": 170,
+          "model": null
+        },
+        "II": {
+          "D": 20.25,
+          "R": 33.0,
+          "T": 1.25,
+          "cost": 136,
+          "model": null
+        },
+        "A": {
+          "D": 28.35,
+          "R": 33.0,
+          "T": 1.25,
+          "cost": 238,
+          "model": null
+        },
+        "B": {
+          "D": 20.25,
+          "R": 39.6,
+          "T": 1.041667,
+          "cost": 238,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Every 5 s, removes an allied slow or restores 8 integrity."
+    },
+    "G22": {
+      "id": "G22",
+      "key": "Griffin",
+      "es": "Grifo",
+      "en": "Griffin",
+      "effectES": "Intercepta al portador, +25% de alcance cuando huye",
+      "cost": 210,
+      "currency": "pearls",
+      "damage": 30.0,
+      "radius": 39.0,
+      "interval": 1.6,
+      "medium": "air",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 30.0,
+          "R": 39.0,
+          "T": 1.6,
+          "cost": 210,
+          "model": null
+        },
+        "II": {
+          "D": 40.5,
+          "R": 42.9,
+          "T": 1.6,
+          "cost": 168,
+          "model": null
+        },
+        "A": {
+          "D": 56.7,
+          "R": 42.9,
+          "T": 1.6,
+          "cost": 294,
+          "model": null
+        },
+        "B": {
+          "D": 40.5,
+          "R": 51.48,
+          "T": 1.333333,
+          "cost": 294,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Intercepts carriers with 25% more range during escape."
+    },
+    "G23": {
+      "id": "G23",
+      "key": "Hydra",
+      "es": "Hidra",
+      "en": "Hydra",
+      "effectES": "Tres cabezas eligen objetivos diferentes",
+      "cost": 250,
+      "currency": "pearls",
+      "damage": 14.0,
+      "radius": 29.0,
+      "interval": 1.5,
+      "medium": "land",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 14.0,
+          "R": 29.0,
+          "T": 1.5,
+          "cost": 250,
+          "model": null
+        },
+        "II": {
+          "D": 18.9,
+          "R": 31.9,
+          "T": 1.5,
+          "cost": 200,
+          "model": null
+        },
+        "A": {
+          "D": 26.46,
+          "R": 31.9,
+          "T": 1.5,
+          "cost": 350,
+          "model": null
+        },
+        "B": {
+          "D": 18.9,
+          "R": 38.28,
+          "T": 1.25,
+          "cost": 350,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Each of the three heads picks a separate target."
+    },
+    "G24": {
+      "id": "G24",
+      "key": "Kraken",
+      "es": "Kraken",
+      "en": "Kraken",
+      "effectES": "Sujeta a dos en radio 7 durante 0,7 s cada 6 s",
+      "cost": 260,
+      "currency": "pearls",
+      "damage": 32.0,
+      "radius": 33.0,
+      "interval": 1.9,
+      "medium": "water",
+      "family": "myths",
+      "forms": {
+        "I": {
+          "D": 32.0,
+          "R": 33.0,
+          "T": 1.9,
+          "cost": 260,
+          "model": null
+        },
+        "II": {
+          "D": 43.2,
+          "R": 36.3,
+          "T": 1.9,
+          "cost": 208,
+          "model": null
+        },
+        "A": {
+          "D": 60.48,
+          "R": 36.3,
+          "T": 1.9,
+          "cost": 364,
+          "model": null
+        },
+        "B": {
+          "D": 43.2,
+          "R": 43.56,
+          "T": 1.583333,
+          "cost": 364,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Holds two enemies within 7 units for 0.7 s every 6 s."
+    },
+    "G25": {
+      "id": "G25",
+      "key": "Rex",
+      "es": "Tiranosaurio",
+      "en": "Tyrannosaurus",
+      "effectES": "Mordida final, daño ×1,5 bajo 30% de salud",
+      "cost": 235,
+      "currency": "pearls",
+      "damage": 54.0,
+      "radius": 26.0,
+      "interval": 2.1,
+      "medium": "land",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 54.0,
+          "R": 26.0,
+          "T": 2.1,
+          "cost": 235,
+          "model": null
+        },
+        "II": {
+          "D": 72.9,
+          "R": 28.6,
+          "T": 2.1,
+          "cost": 188,
+          "model": null
+        },
+        "A": {
+          "D": 102.06,
+          "R": 28.6,
+          "T": 2.1,
+          "cost": 329,
+          "model": null
+        },
+        "B": {
+          "D": 72.9,
+          "R": 34.32,
+          "T": 1.75,
+          "cost": 329,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Bites for 1.5× damage below 30% health."
+    },
+    "G26": {
+      "id": "G26",
+      "key": "Triceratops",
+      "es": "Triceratops",
+      "en": "Triceratops",
+      "effectES": "Reduce armadura en 0,12 durante 4 s",
+      "cost": 200,
+      "currency": "pearls",
+      "damage": 30.0,
+      "radius": 25.0,
+      "interval": 1.7,
+      "medium": "land",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 30.0,
+          "R": 25.0,
+          "T": 1.7,
+          "cost": 200,
+          "model": null
+        },
+        "II": {
+          "D": 40.5,
+          "R": 27.5,
+          "T": 1.7,
+          "cost": 160,
+          "model": null
+        },
+        "A": {
+          "D": 56.7,
+          "R": 27.5,
+          "T": 1.7,
+          "cost": 280,
+          "model": null
+        },
+        "B": {
+          "D": 40.5,
+          "R": 33.0,
+          "T": 1.416667,
+          "cost": 280,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Reduces armour by 0.12 for 4 s."
+    },
+    "G27": {
+      "id": "G27",
+      "key": "Raptor",
+      "es": "Velociraptor",
+      "en": "Velociraptor",
+      "effectES": "Tercer golpe consecutivo sobre un blanco duplica daño",
+      "cost": 145,
+      "currency": "pearls",
+      "damage": 12.0,
+      "radius": 30.0,
+      "interval": 0.7,
+      "medium": "land",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 12.0,
+          "R": 30.0,
+          "T": 0.7,
+          "cost": 145,
+          "model": null
+        },
+        "II": {
+          "D": 16.2,
+          "R": 33.0,
+          "T": 0.7,
+          "cost": 116,
+          "model": null
+        },
+        "A": {
+          "D": 22.68,
+          "R": 33.0,
+          "T": 0.7,
+          "cost": 203,
+          "model": null
+        },
+        "B": {
+          "D": 16.2,
+          "R": 39.6,
+          "T": 0.583333,
+          "cost": 203,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Doubles the third consecutive hit on the same target."
+    },
+    "G28": {
+      "id": "G28",
+      "key": "Pteranodon",
+      "es": "Pteranodón",
+      "en": "Pteranodon",
+      "effectES": "Sobrevuelo daña a dos rivales consecutivos al 75%",
+      "cost": 175,
+      "currency": "pearls",
+      "damage": 21.0,
+      "radius": 42.0,
+      "interval": 1.4,
+      "medium": "air",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 21.0,
+          "R": 42.0,
+          "T": 1.4,
+          "cost": 175,
+          "model": null
+        },
+        "II": {
+          "D": 28.35,
+          "R": 46.2,
+          "T": 1.4,
+          "cost": 140,
+          "model": null
+        },
+        "A": {
+          "D": 39.69,
+          "R": 46.2,
+          "T": 1.4,
+          "cost": 245,
+          "model": null
+        },
+        "B": {
+          "D": 28.35,
+          "R": 55.44,
+          "T": 1.166667,
+          "cost": 245,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Flies over two consecutive enemies, hitting each at 75% damage."
+    },
+    "G29": {
+      "id": "G29",
+      "key": "Ankylosaur",
+      "es": "Anquilosaurio",
+      "en": "Ankylosaur",
+      "effectES": "Barrido circular, retrocede al líder 2 studs cada 5 s",
+      "cost": 180,
+      "currency": "pearls",
+      "damage": 29.0,
+      "radius": 22.0,
+      "interval": 1.6,
+      "medium": "land",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 29.0,
+          "R": 22.0,
+          "T": 1.6,
+          "cost": 180,
+          "model": null
+        },
+        "II": {
+          "D": 39.15,
+          "R": 24.2,
+          "T": 1.6,
+          "cost": 144,
+          "model": null
+        },
+        "A": {
+          "D": 54.81,
+          "R": 24.2,
+          "T": 1.6,
+          "cost": 252,
+          "model": null
+        },
+        "B": {
+          "D": 39.15,
+          "R": 29.04,
+          "T": 1.333333,
+          "cost": 252,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Sweeps the lead enemy back 2 units every 5 s."
+    },
+    "G30": {
+      "id": "G30",
+      "key": "Mammoth",
+      "es": "Mamut",
+      "en": "Mammoth",
+      "effectES": "Escarcha en radio 8, reduce 30% durante 2 s",
+      "cost": 215,
+      "currency": "pearls",
+      "damage": 28.0,
+      "radius": 28.0,
+      "interval": 1.8,
+      "medium": "land",
+      "family": "prehistoric",
+      "forms": {
+        "I": {
+          "D": 28.0,
+          "R": 28.0,
+          "T": 1.8,
+          "cost": 215,
+          "model": null
+        },
+        "II": {
+          "D": 37.8,
+          "R": 30.8,
+          "T": 1.8,
+          "cost": 172,
+          "model": null
+        },
+        "A": {
+          "D": 52.92,
+          "R": 30.8,
+          "T": 1.8,
+          "cost": 301,
+          "model": null
+        },
+        "B": {
+          "D": 37.8,
+          "R": 36.96,
+          "T": 1.5,
+          "cost": 301,
+          "model": null
+        }
+      },
+      "source": "F00",
+      "effectEN": "Slows by 30% within 8 units for 2 s."
+    },
+    "S01": {
+      "id": "S01",
+      "key": "Arrow",
+      "es": "Torre de flechas",
+      "en": "Arrow Tower",
+      "effectES": "Prioridad al más próximo al nido",
+      "cost": 110,
+      "currency": "pearls",
+      "damage": 9.0,
+      "radius": 30.0,
+      "interval": 0.6,
+      "effectEN": "Targets the enemy closest to the nest."
+    },
+    "S02": {
+      "id": "S02",
+      "key": "Ballista",
+      "es": "Ballesta",
+      "en": "Ballista",
+      "effectES": "Atraviesa dos rivales e ignora 25% de armadura",
+      "cost": 170,
+      "currency": "pearls",
+      "damage": 36.0,
+      "radius": 39.0,
+      "interval": 2.0,
+      "effectEN": "Pierces two enemies and ignores 25% of armour."
+    },
+    "S03": {
+      "id": "S03",
+      "key": "Cannon",
+      "es": "Cañón",
+      "en": "Cannon",
+      "effectES": "Explosión de radio 6, secundarios al 50%",
+      "cost": 185,
+      "currency": "pearls",
+      "damage": 31.0,
+      "radius": 32.0,
+      "interval": 1.8,
+      "effectEN": "Blasts a radius of 6. Secondary targets take half damage."
+    },
+    "S04": {
+      "id": "S04",
+      "key": "Mortar",
+      "es": "Mortero",
+      "en": "Mortar",
+      "effectES": "Apuntar a terreno, retardo 0,6 s y radio 9",
+      "cost": 205,
+      "currency": "pearls",
+      "damage": 45.0,
+      "radius": 56.0,
+      "interval": 2.8,
+      "effectEN": "Hits the selected ground within 9 units after 0.6 s."
+    },
+    "S05": {
+      "id": "S05",
+      "key": "Missile",
+      "es": "Lanzamisiles",
+      "en": "Missile Launcher",
+      "effectES": "Persigue élites y readquiere si cae el blanco",
+      "cost": 230,
+      "currency": "pearls",
+      "damage": 48.0,
+      "radius": 46.0,
+      "interval": 2.4,
+      "effectEN": "Tracks elites and locks onto a new target after a kill."
+    },
+    "S06": {
+      "id": "S06",
+      "key": "Sniper",
+      "es": "Francotirador",
+      "en": "Sniper",
+      "effectES": "Dispara al portador de mayor progreso de fuga",
+      "cost": 240,
+      "currency": "pearls",
+      "damage": 59.0,
+      "radius": 110.0,
+      "interval": 3.0,
+      "effectEN": "Targets the carrier furthest along its escape route."
+    },
+    "S07": {
+      "id": "S07",
+      "key": "Laser",
+      "es": "Torre láser",
+      "en": "Laser Tower",
+      "effectES": "Potencia sube 10% por segundo sobre el mismo blanco hasta 40%",
+      "cost": 195,
+      "currency": "pearls",
+      "damage": 5.0,
+      "radius": 31.0,
+      "interval": 0.25,
+      "effectEN": "Gains 10% damage each second on one target, up to 40%."
+    },
+    "S08": {
+      "id": "S08",
+      "key": "Tesla",
+      "es": "Torre Tesla",
+      "en": "Tesla Tower",
+      "effectES": "Dos saltos con factor 0,65 en radio 10",
+      "cost": 220,
+      "currency": "pearls",
+      "damage": 22.0,
+      "radius": 29.0,
+      "interval": 1.4,
+      "effectEN": "Chains twice within 10 units at a factor of 0.65."
+    },
+    "S09": {
+      "id": "S09",
+      "key": "Flame",
+      "es": "Lanzallamas",
+      "en": "Flamethrower",
+      "effectES": "Cono de 50 grados, quema 3 por segundo durante 2 s",
+      "cost": 175,
+      "currency": "pearls",
+      "damage": 7.0,
+      "radius": 20.0,
+      "interval": 0.5,
+      "effectEN": "Burns a 50° cone for 3 damage per second for 2 s."
+    },
+    "S10": {
+      "id": "S10",
+      "key": "Ice",
+      "es": "Torre de hielo",
+      "en": "Ice Tower",
+      "effectES": "Reduce 25% de velocidad durante 2 s",
+      "cost": 155,
+      "currency": "pearls",
+      "damage": 8.0,
+      "radius": 27.0,
+      "interval": 1.2,
+      "effectEN": "Slows by 25% for 2 s."
+    },
+    "S11": {
+      "id": "S11",
+      "key": "Plasma",
+      "es": "Torre de plasma",
+      "en": "Plasma Tower",
+      "effectES": "Perfora tres en línea con 75% del daño previo",
+      "cost": 245,
+      "currency": "pearls",
+      "damage": 26.0,
+      "radius": 34.0,
+      "interval": 1.6,
+      "effectEN": "Pierces three in line, dealing 75% of each previous hit."
+    },
+    "S12": {
+      "id": "S12",
+      "key": "Venom",
+      "es": "Torre de veneno",
+      "en": "Venom Tower",
+      "effectES": "Veneno 4 por segundo durante 4 s sin acumulación propia",
+      "cost": 170,
+      "currency": "pearls",
+      "damage": 10.0,
+      "radius": 28.0,
+      "interval": 1.0,
+      "effectEN": "Deals 4 poison damage per second for 4 s. Does not stack with itself."
+    },
+    "S13": {
+      "id": "S13",
+      "key": "Gravity",
+      "es": "Torre gravitatoria",
+      "en": "Gravity Tower",
+      "effectES": "Agrupa tres enemigos 3 studs hacia el blanco por su carril",
+      "cost": 235,
+      "currency": "pearls",
+      "damage": 12.0,
+      "radius": 31.0,
+      "interval": 2.5,
+      "effectEN": "Draws three enemies 3 units towards the target along their lanes."
+    },
+    "S14": {
+      "id": "S14",
+      "key": "Sonic",
+      "es": "Torre sónica",
+      "en": "Sonic Tower",
+      "effectES": "Interrumpe 0,35 s en radio 7",
+      "cost": 180,
+      "currency": "pearls",
+      "damage": 15.0,
+      "radius": 24.0,
+      "interval": 2.0,
+      "effectEN": "Interrupts for 0.35 s within 7 units."
+    },
+    "S15": {
+      "id": "S15",
+      "key": "Air",
+      "es": "Torre antiaérea",
+      "en": "Anti-Air Tower",
+      "effectES": "Prioriza voladores, 60% contra otros objetivos",
+      "cost": 155,
+      "currency": "pearls",
+      "damage": 23.0,
+      "radius": 37.0,
+      "interval": 1.1,
+      "effectEN": "Prioritises flyers. Deals 60% damage to other targets."
+    },
+    "S16": {
+      "id": "S16",
+      "key": "Sub",
+      "es": "Torre submarina",
+      "en": "Submarine Tower",
+      "effectES": "Solo agua, daño ×1,3 contra camuflados revelados",
+      "cost": 160,
+      "currency": "pearls",
+      "damage": 25.0,
+      "radius": 34.0,
+      "interval": 1.4,
+      "effectEN": "Water only. Deals 1.3× damage to revealed enemies."
+    },
+    "S17": {
+      "id": "S17",
+      "key": "Watch",
+      "es": "Torre de vigilancia",
+      "en": "Watchtower",
+      "effectES": "Revela por 2 s en el alcance",
+      "cost": 130,
+      "currency": "pearls",
+      "damage": 0.0,
+      "radius": 38.0,
+      "interval": 1.0,
+      "effectEN": "Reveals enemies in range for 2 s."
+    },
+    "S18": {
+      "id": "S18",
+      "key": "Portal",
+      "es": "Portal defensivo",
+      "en": "Defensive Portal",
+      "effectES": "Retrocede 9 studs al primer atacante sin huevo",
+      "cost": 265,
+      "currency": "pearls",
+      "damage": 0.0,
+      "radius": 26.0,
+      "interval": 12.0,
+      "effectEN": "Pushes the first attacker without an egg back 9 units."
+    },
+    "S19": {
+      "id": "S19",
+      "key": "Heal",
+      "es": "Torre de curación",
+      "en": "Healing Tower",
+      "effectES": "Restaura 12 de integridad al aliado más deteriorado",
+      "cost": 155,
+      "currency": "pearls",
+      "damage": 0.0,
+      "radius": 24.0,
+      "interval": 3.0,
+      "effectEN": "Restores 12 integrity to the most damaged ally."
+    },
+    "S20": {
+      "id": "S20",
+      "key": "Shield",
+      "es": "Generador de escudos",
+      "en": "Shield Generator",
+      "effectES": "Absorbe los siguientes 18 puntos por aliado durante 4 s",
+      "cost": 215,
+      "currency": "pearls",
+      "damage": 0.0,
+      "radius": 26.0,
+      "interval": 6.0,
+      "effectEN": "Absorbs 18 damage per ally over 4 s."
+    },
+    "S21": {
+      "id": "S21",
+      "key": "Barracks",
+      "es": "Cuartel de refuerzos",
+      "en": "Barracks",
+      "effectES": "Dos auxiliares durante 5 s, golpe cada segundo",
+      "cost": 245,
+      "currency": "pearls",
+      "damage": 12.0,
+      "radius": 30.0,
+      "interval": 6.0,
+      "effectEN": "Calls two helpers that attack every second for 5 s."
+    },
+    "S22": {
+      "id": "S22",
+      "key": "Drone",
+      "es": "Fábrica de drones",
+      "en": "Drone Factory",
+      "effectES": "Tres drones por 6 s, golpe cada 1,5 s",
+      "cost": 250,
+      "currency": "pearls",
+      "damage": 9.0,
+      "radius": 45.0,
+      "interval": 8.0,
+      "effectEN": "Deploys three drones for 6 s. They attack every 1.5 s."
+    },
+    "S23": {
+      "id": "S23",
+      "key": "Keep",
+      "es": "Fortaleza",
+      "en": "Fortress",
+      "effectES": "Una vez por oleada retrasa el primer robo 2 s",
+      "cost": 280,
+      "currency": "pearls",
+      "damage": 20.0,
+      "radius": 32.0,
+      "interval": 1.5,
+      "effectEN": "Delays the first theft by 2 s once per wave."
+    },
+    "S24": {
+      "id": "S24",
+      "key": "Plant",
+      "es": "Central energética",
+      "en": "Power Plant",
+      "effectES": "Genera 2 de energía solo en oleada, máximo dos centrales",
+      "cost": 225,
+      "currency": "pearls",
+      "damage": 0.0,
+      "radius": 0.0,
+      "interval": 5.0,
+      "effectEN": "Generates 2 energy during combat. Limit two plants."
+    },
+    "P01": {
+      "id": "P01",
+      "key": "Storm",
+      "es": "Tormenta eléctrica",
+      "en": "Storm",
+      "effectES": "5 saltos de 18 de daño",
+      "cost": 32,
+      "currency": "energy",
+      "cooldown": 24.0,
+      "duration": 0.0,
+      "targetES": "Grupo",
+      "effectEN": "Chains five times for 18 damage each."
+    },
+    "P02": {
+      "id": "P02",
+      "key": "Tsunami",
+      "es": "Tsunami",
+      "en": "Tsunami",
+      "effectES": "Retrocede 8 studs y causa 22",
+      "cost": 45,
+      "currency": "energy",
+      "cooldown": 38.0,
+      "duration": 0.0,
+      "targetES": "Ruta",
+      "effectEN": "Pushes enemies back 8 units and deals 22 damage."
+    },
+    "P03": {
+      "id": "P03",
+      "key": "Quake",
+      "es": "Terremoto",
+      "en": "Quake",
+      "effectES": "Tres pulsos de 12, solo superficie",
+      "cost": 40,
+      "currency": "energy",
+      "cooldown": 36.0,
+      "duration": 3.0,
+      "targetES": "Campo",
+      "effectEN": "Sends three pulses of 12 damage along the surface."
+    },
+    "P04": {
+      "id": "P04",
+      "key": "Eruption",
+      "es": "Erupción volcánica",
+      "en": "Eruption",
+      "effectES": "Lava 10 por segundo",
+      "cost": 42,
+      "currency": "energy",
+      "cooldown": 35.0,
+      "duration": 5.0,
+      "targetES": "Área 12",
+      "effectEN": "Lava deals 10 damage per second."
+    },
+    "P05": {
+      "id": "P05",
+      "key": "Tornado",
+      "es": "Tornado",
+      "en": "Tornado",
+      "effectES": "Agrupa cuatro, desplazamiento máximo 6",
+      "cost": 36,
+      "currency": "energy",
+      "cooldown": 32.0,
+      "duration": 3.0,
+      "targetES": "Área 10",
+      "effectEN": "Pulls four enemies together by up to 6 units."
+    },
+    "P06": {
+      "id": "P06",
+      "key": "Blizzard",
+      "es": "Ventisca",
+      "en": "Blizzard",
+      "effectES": "Frena 38% y causa 4 por segundo",
+      "cost": 38,
+      "currency": "energy",
+      "cooldown": 30.0,
+      "duration": 5.0,
+      "targetES": "Área 18",
+      "effectEN": "Slows by 38% and deals 4 damage per second."
+    },
+    "P07": {
+      "id": "P07",
+      "key": "Calm",
+      "es": "Cámara lenta · Marea calma",
+      "en": "Calm",
+      "effectES": "Usar Calm original, slow 0,45",
+      "cost": 25,
+      "currency": "energy",
+      "cooldown": 24.0,
+      "duration": 6.0,
+      "targetES": "Campo",
+      "effectEN": "Slows the field by 45%."
+    },
+    "P08": {
+      "id": "P08",
+      "key": "Freeze",
+      "es": "Congelación temporal",
+      "en": "Freeze",
+      "effectES": "Detiene enemigos ordinarios",
+      "cost": 45,
+      "currency": "energy",
+      "cooldown": 40.0,
+      "duration": 2.0,
+      "targetES": "Campo",
+      "effectEN": "Stops ordinary enemies."
+    },
+    "P09": {
+      "id": "P09",
+      "key": "Surge",
+      "es": "Aceleración aliada · Impulso coralino",
+      "en": "Surge",
+      "effectES": "Usar Surge original, velocidad ×1,35 y frecuencia ×1,25",
+      "cost": 35,
+      "currency": "energy",
+      "cooldown": 32.0,
+      "duration": 8.0,
+      "targetES": "Aliados",
+      "effectEN": "Multiplies allied speed by 1.35 and attack frequency by 1.25."
+    },
+    "P10": {
+      "id": "P10",
+      "key": "Refresh",
+      "es": "Reinicio de recarga",
+      "en": "Refresh",
+      "effectES": "Resta 12 s sin afectar al propio ni definitivas",
+      "cost": 50,
+      "currency": "energy",
+      "cooldown": 55.0,
+      "duration": 0.0,
+      "targetES": "Otro poder",
+      "effectEN": "Cuts other cooldowns by 12 s, excluding ultimates."
+    },
+    "P11": {
+      "id": "P11",
+      "key": "Rewind",
+      "es": "Retroceso enemigo",
+      "en": "Rewind",
+      "effectES": "Devuelve 12 studs en su ruta actual",
+      "cost": 30,
+      "currency": "energy",
+      "cooldown": 28.0,
+      "duration": 0.0,
+      "targetES": "Objetivo",
+      "effectEN": "Pushes a target back 12 units along its path."
+    },
+    "P12": {
+      "id": "P12",
+      "key": "Stasis",
+      "es": "Estasis selectiva",
+      "en": "Stasis",
+      "effectES": "Inmoviliza un portador",
+      "cost": 24,
+      "currency": "energy",
+      "cooldown": 22.0,
+      "duration": 3.0,
+      "targetES": "Objetivo",
+      "effectEN": "Immobilises a carrier."
+    },
+    "P13": {
+      "id": "P13",
+      "key": "Dome",
+      "es": "Escudo total",
+      "en": "Dome",
+      "effectES": "Absorbe 25 de daño por unidad",
+      "cost": 44,
+      "currency": "energy",
+      "cooldown": 42.0,
+      "duration": 5.0,
+      "targetES": "Equipo",
+      "effectEN": "Absorbs 25 damage per unit."
+    },
+    "P14": {
+      "id": "P14",
+      "key": "Restore",
+      "es": "Curación masiva",
+      "en": "Restore",
+      "effectES": "Recupera 30 de integridad por unidad activa",
+      "cost": 30,
+      "currency": "energy",
+      "cooldown": 27.0,
+      "duration": 0.0,
+      "targetES": "Equipo",
+      "effectEN": "Restores 30 integrity per active unit."
+    },
+    "P15": {
+      "id": "P15",
+      "key": "Regen",
+      "es": "Regeneración",
+      "en": "Regen",
+      "effectES": "Recupera 5 de integridad por segundo",
+      "cost": 25,
+      "currency": "energy",
+      "cooldown": 25.0,
+      "duration": 8.0,
+      "targetES": "Área 20",
+      "effectEN": "Restores 5 integrity per second."
+    },
+    "P16": {
+      "id": "P16",
+      "key": "Revive",
+      "es": "Resurrección",
+      "en": "Revive",
+      "effectES": "Reactiva con 60% de integridad",
+      "cost": 48,
+      "currency": "energy",
+      "cooldown": 48.0,
+      "duration": 0.0,
+      "targetES": "Aliado agotado",
+      "effectEN": "Reactivates an ally at 60% integrity."
+    },
+    "P17": {
+      "id": "P17",
+      "key": "Veil",
+      "es": "Invisibilidad",
+      "en": "Veil",
+      "effectES": "Evita ser elegido para hostigamiento",
+      "cost": 24,
+      "currency": "energy",
+      "cooldown": 25.0,
+      "duration": 5.0,
+      "targetES": "Aliado",
+      "effectEN": "Prevents enemies from targeting this ally."
+    },
+    "P18": {
+      "id": "P18",
+      "key": "EggWard",
+      "es": "Protección del huevo",
+      "en": "Egg Ward",
+      "effectES": "Bloquea un intento de captura y desvía 4 studs",
+      "cost": 38,
+      "currency": "energy",
+      "cooldown": 35.0,
+      "duration": 4.0,
+      "targetES": "Nido",
+      "effectEN": "Blocks one theft and deflects the thief 4 units."
+    },
+    "P19": {
+      "id": "P19",
+      "key": "Meteor",
+      "es": "Lluvia de meteoritos",
+      "en": "Meteor",
+      "effectES": "Tres impactos de 30, anticipar el punto",
+      "cost": 50,
+      "currency": "energy",
+      "cooldown": 45.0,
+      "duration": 3.0,
+      "targetES": "Área 14",
+      "effectEN": "Aim ahead for three hits of 30 damage."
+    },
+    "P20": {
+      "id": "P20",
+      "key": "Void",
+      "es": "Agujero negro",
+      "en": "Void",
+      "effectES": "Retiene hasta cinco y causa 6 por segundo",
+      "cost": 55,
+      "currency": "energy",
+      "cooldown": 50.0,
+      "duration": 4.0,
+      "targetES": "Área 12",
+      "effectEN": "Holds up to five targets and deals 6 damage per second."
+    },
+    "P21": {
+      "id": "P21",
+      "key": "Titan",
+      "es": "Invocación de titán",
+      "en": "Titan",
+      "effectES": "Aliado temporal de daño 35 por segundo",
+      "cost": 55,
+      "currency": "energy",
+      "cooldown": 52.0,
+      "duration": 10.0,
+      "targetES": "Base válida",
+      "effectEN": "Summons an ally that deals 35 damage per second."
+    },
+    "P22": {
+      "id": "P22",
+      "key": "Clone",
+      "es": "Clonación temporal",
+      "en": "Clone",
+      "effectES": "Copia temporal al 60% de daño sin economía",
+      "cost": 44,
+      "currency": "energy",
+      "cooldown": 38.0,
+      "duration": 8.0,
+      "targetES": "Guardián",
+      "effectEN": "Creates a temporary copy with 60% damage and no income."
+    },
+    "P23": {
+      "id": "P23",
+      "key": "Invert",
+      "es": "Inversión gravitatoria",
+      "en": "Invert",
+      "effectES": "Suspende y causa 15 al descender",
+      "cost": 42,
+      "currency": "energy",
+      "cooldown": 36.0,
+      "duration": 2.0,
+      "targetES": "Área 16",
+      "effectEN": "Lifts enemies, then deals 15 damage when they land."
+    },
+    "P24": {
+      "id": "P24",
+      "key": "Echo",
+      "es": "Rayo orbital · Pulso sonar",
+      "en": "Echo",
+      "effectES": "Mantener Echo, 18 daño inicial en radio 28 y revelación, haz vertical",
+      "cost": 18,
+      "currency": "energy",
+      "cooldown": 18.0,
+      "duration": 8.0,
+      "targetES": "Nido",
+      "effectEN": "Reveals enemies and deals 18 initial damage within 28 units of the nest."
+    },
+    "T01": {
+      "id": "T01",
+      "key": "Radar",
+      "es": "Radar",
+      "en": "Radar",
+      "effectES": "Muestra próxima composición y alcance de fuga",
+      "cost": 75,
+      "currency": "pearls",
+      "cooldown": 20.0,
+      "duration": 8.0,
+      "targetES": "Ruta",
+      "effectEN": "Shows the next wave and escape range."
+    },
+    "T02": {
+      "id": "T02",
+      "key": "Thermal",
+      "es": "Detector térmico",
+      "en": "Thermal",
+      "effectES": "Revela ocultos sin causar daño",
+      "cost": 85,
+      "currency": "pearls",
+      "cooldown": 18.0,
+      "duration": 6.0,
+      "targetES": "Área 25",
+      "effectEN": "Reveals hidden enemies without dealing damage."
+    },
+    "T03": {
+      "id": "T03",
+      "key": "Scope",
+      "es": "Prismáticos",
+      "en": "Scope",
+      "effectES": "Alcance +20%",
+      "cost": 95,
+      "currency": "pearls",
+      "cooldown": 20.0,
+      "duration": 10.0,
+      "targetES": "Aliado",
+      "effectEN": "Extends range by 20%."
+    },
+    "T04": {
+      "id": "T04",
+      "key": "Repair",
+      "es": "Kit de reparación",
+      "en": "Repair",
+      "effectES": "Repara 45 de integridad",
+      "cost": 70,
+      "currency": "pearls",
+      "cooldown": 16.0,
+      "duration": 0.0,
+      "targetES": "Estructura",
+      "effectEN": "Repairs 45 integrity."
+    },
+    "T05": {
+      "id": "T05",
+      "key": "Amp",
+      "es": "Amplificador",
+      "en": "Amp",
+      "effectES": "Daño +25%",
+      "cost": 125,
+      "currency": "pearls",
+      "cooldown": 26.0,
+      "duration": 8.0,
+      "targetES": "Aliado",
+      "effectEN": "Boosts damage by 25%."
+    },
+    "T06": {
+      "id": "T06",
+      "key": "Scout",
+      "es": "Dron explorador",
+      "en": "Scout",
+      "effectES": "Marca primer enemigo de cada grupo, recibe +12% de daño",
+      "cost": 95,
+      "currency": "pearls",
+      "cooldown": 22.0,
+      "duration": 10.0,
+      "targetES": "Ruta",
+      "effectEN": "Marks the first enemy of each group for 12% extra damage taken."
+    },
+    "T07": {
+      "id": "T07",
+      "key": "Jump",
+      "es": "Teletransportador",
+      "en": "Jump",
+      "effectES": "Reubica en oleada con validación, sin cambiar inversión",
+      "cost": 120,
+      "currency": "pearls",
+      "cooldown": 30.0,
+      "duration": 0.0,
+      "targetES": "Aliado y destino",
+      "effectEN": "Relocates a unit during combat while retaining its investment."
+    },
+    "T08": {
+      "id": "T08",
+      "key": "Raft",
+      "es": "Plataforma flotante",
+      "en": "Raft",
+      "effectES": "Habilita base terrestre de radio 5 hasta fin de partida",
+      "cost": 80,
+      "currency": "pearls",
+      "cooldown": 0.0,
+      "duration": null,
+      "targetES": "Agua libre",
+      "effectEN": "Adds a land base of radius 5 until the match ends."
+    },
+    "T09": {
+      "id": "T09",
+      "key": "Tank",
+      "es": "Acuario portátil",
+      "en": "Tank",
+      "effectES": "Habilita base acuática de radio 5 hasta fin de partida",
+      "cost": 80,
+      "currency": "pearls",
+      "cooldown": 0.0,
+      "duration": null,
+      "targetES": "Tierra libre",
+      "effectEN": "Adds a water base of radius 5 until the match ends."
+    },
+    "T10": {
+      "id": "T10",
+      "key": "High",
+      "es": "Plataforma elevada",
+      "en": "High",
+      "effectES": "Da +10% alcance a una estructura",
+      "cost": 100,
+      "currency": "pearls",
+      "cooldown": 0.0,
+      "duration": null,
+      "targetES": "Tierra libre",
+      "effectEN": "Extends a structure’s range by 10%."
+    },
+    "T11": {
+      "id": "T11",
+      "key": "Decoy",
+      "es": "Señuelo",
+      "en": "Decoy",
+      "effectES": "Detiene al siguiente enemigo 1 s y lo marca",
+      "cost": 90,
+      "currency": "pearls",
+      "cooldown": 24.0,
+      "duration": 6.0,
+      "targetES": "Ruta",
+      "effectEN": "Stops and marks the next enemy for 1 s."
+    },
+    "T12": {
+      "id": "T12",
+      "key": "Carrier",
+      "es": "Transportador de huevos",
+      "en": "Carrier",
+      "effectES": "Reduce a la mitad el siguiente tiempo de recuperación",
+      "cost": 110,
+      "currency": "pearls",
+      "cooldown": 25.0,
+      "duration": 10.0,
+      "targetES": "Nido",
+      "effectEN": "Halves the next recovery time."
+    },
+    "T13": {
+      "id": "T13",
+      "key": "Gen",
+      "es": "Generador portátil",
+      "en": "Gen",
+      "effectES": "Añade 12 energía hasta el límite",
+      "cost": 90,
+      "currency": "pearls",
+      "cooldown": 24.0,
+      "duration": 0.0,
+      "targetES": "Equipo",
+      "effectEN": "Adds up to 12 energy."
+    },
+    "T14": {
+      "id": "T14",
+      "key": "Cell",
+      "es": "Batería",
+      "en": "Cell",
+      "effectES": "Eleva la capacidad en 20, máximo una",
+      "cost": 120,
+      "currency": "pearls",
+      "cooldown": 0.0,
+      "duration": null,
+      "targetES": "Equipo",
+      "effectEN": "Raises capacity by 20. Limit one."
+    },
+    "T15": {
+      "id": "T15",
+      "key": "Yield",
+      "es": "Multiplicador energético",
+      "en": "Yield",
+      "effectES": "Regeneración natural ×1,5",
+      "cost": 100,
+      "currency": "pearls",
+      "cooldown": 28.0,
+      "duration": 10.0,
+      "targetES": "Equipo",
+      "effectEN": "Multiplies natural regeneration by 1.5."
+    },
+    "T16": {
+      "id": "T16",
+      "key": "Learn",
+      "es": "Acelerador evolutivo",
+      "en": "Learn",
+      "effectES": "Siguiente mejora con 25% de descuento, una vez",
+      "cost": 75,
+      "currency": "pearls",
+      "cooldown": 35.0,
+      "duration": 15.0,
+      "targetES": "Aliado",
+      "effectEN": "Discounts the next upgrade by 25% once."
+    },
+    "T17": {
+      "id": "T17",
+      "key": "Magnet",
+      "es": "Imán de recursos",
+      "en": "Magnet",
+      "effectES": "Añade 2 perlas por baja única hasta 20",
+      "cost": 130,
+      "currency": "pearls",
+      "cooldown": 36.0,
+      "duration": 10.0,
+      "targetES": "Equipo",
+      "effectEN": "Adds 2 pearls per distinct kill up to 20."
+    },
+    "T18": {
+      "id": "T18",
+      "key": "Command",
+      "es": "Centro de mando",
+      "en": "Command",
+      "effectES": "+10% frecuencia en radio 18, no acumulable",
+      "cost": 175,
+      "currency": "pearls",
+      "cooldown": 0.0,
+      "duration": null,
+      "targetES": "Base válida",
+      "effectEN": "Raises attack frequency by 10% within 18 units. Does not stack."
+    },
+    "R01": {
+      "id": "R01",
+      "key": "Mine",
+      "es": "Mina explosiva",
+      "en": "Mine",
+      "effectES": "35 daño en radio 6",
+      "cost": 65,
+      "currency": "pearls",
+      "cooldown": 8.0,
+      "duration": 0.0,
+      "targetES": "Ruta",
+      "effectEN": "Deals 35 damage within 6 units."
+    },
+    "R02": {
+      "id": "R02",
+      "key": "Shock",
+      "es": "Mina eléctrica",
+      "en": "Shock",
+      "effectES": "Paraliza a tres en radio 5",
+      "cost": 60,
+      "currency": "pearls",
+      "cooldown": 8.0,
+      "duration": 1.0,
+      "targetES": "Ruta",
+      "effectEN": "Paralyses three within 5 units."
+    },
+    "R03": {
+      "id": "R03",
+      "key": "Frost",
+      "es": "Mina congelante",
+      "en": "Frost",
+      "effectES": "Congela al primero",
+      "cost": 70,
+      "currency": "pearls",
+      "cooldown": 9.0,
+      "duration": 2.0,
+      "targetES": "Ruta",
+      "effectEN": "Freezes the first enemy."
+    },
+    "R04": {
+      "id": "R04",
+      "key": "Pit",
+      "es": "Foso",
+      "en": "Pit",
+      "effectES": "Retiene un enemigo de superficie",
+      "cost": 50,
+      "currency": "pearls",
+      "cooldown": 6.0,
+      "duration": 1.5,
+      "targetES": "Ruta",
+      "effectEN": "Holds one surface enemy."
+    },
+    "R05": {
+      "id": "R05",
+      "key": "Net",
+      "es": "Red",
+      "en": "Net",
+      "effectES": "Captura al primer volador o fugitivo",
+      "cost": 55,
+      "currency": "pearls",
+      "cooldown": 7.0,
+      "duration": 2.0,
+      "targetES": "Ruta",
+      "effectEN": "Catches the first flyer or escapee."
+    },
+    "R06": {
+      "id": "R06",
+      "key": "Spines",
+      "es": "Espinas",
+      "en": "Spines",
+      "effectES": "10 daño por paso, tres usos",
+      "cost": 75,
+      "currency": "pearls",
+      "cooldown": 10.0,
+      "duration": 8.0,
+      "targetES": "Ruta",
+      "effectEN": "Deals 10 damage per crossing for three uses."
+    },
+    "R07": {
+      "id": "R07",
+      "key": "Wall",
+      "es": "Barricada",
+      "en": "Wall",
+      "effectES": "Detiene dos y caduca, no cambia el grafo",
+      "cost": 80,
+      "currency": "pearls",
+      "cooldown": 10.0,
+      "duration": 3.0,
+      "targetES": "Ruta",
+      "effectEN": "Stops two and expires. Keeps the path intact."
+    },
+    "R08": {
+      "id": "R08",
+      "key": "Glue",
+      "es": "Charco pegajoso",
+      "en": "Glue",
+      "effectES": "Reduce velocidad 30%",
+      "cost": 65,
+      "currency": "pearls",
+      "cooldown": 8.0,
+      "duration": 6.0,
+      "targetES": "Ruta",
+      "effectEN": "Reduces speed by 30%."
+    },
+    "R09": {
+      "id": "R09",
+      "key": "Sand",
+      "es": "Arena movediza",
+      "en": "Sand",
+      "effectES": "Ralentiza del 10 al 45% durante 3 s",
+      "cost": 80,
+      "currency": "pearls",
+      "cooldown": 10.0,
+      "duration": 6.0,
+      "targetES": "Ruta",
+      "effectEN": "Slows enemies by 10–45% for 3 s."
+    },
+    "R10": {
+      "id": "R10",
+      "key": "Bubble",
+      "es": "Burbuja",
+      "en": "Bubble",
+      "effectES": "Suspende uno y lo revela",
+      "cost": 70,
+      "currency": "pearls",
+      "cooldown": 9.0,
+      "duration": 2.0,
+      "targetES": "Ruta",
+      "effectEN": "Lifts and reveals one enemy."
+    },
+    "R11": {
+      "id": "R11",
+      "key": "FakeGate",
+      "es": "Portal falso",
+      "en": "Fake Gate",
+      "effectES": "Desvía 7 studs hacia atrás",
+      "cost": 95,
+      "currency": "pearls",
+      "cooldown": 14.0,
+      "duration": 0.0,
+      "targetES": "Ruta",
+      "effectEN": "Deflects the target back 7 units."
+    },
+    "R12": {
+      "id": "R12",
+      "key": "Bait",
+      "es": "Huevo señuelo",
+      "en": "Bait",
+      "effectES": "Distrae un ladrón 2 s sin editar huevos",
+      "cost": 100,
+      "currency": "pearls",
+      "cooldown": 15.0,
+      "duration": 4.0,
+      "targetES": "Cerca del nido",
+      "effectEN": "Distracts a thief for 2 s while leaving eggs untouched."
+    },
+    "H01": {
+      "id": "H01",
+      "key": "Ignar",
+      "es": "Ignar",
+      "en": "Ignar",
+      "effectES": "Daño p y quemadura adicional de p/4 por segundo durante 2 s. Rastro naranja.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Fuego",
+      "abilities": {
+        "1": "Brasa",
+        "3": "Quemadura",
+        "5": "Cono ígneo",
+        "10": "Muro de lava",
+        "20": "Apocalipsis volcánico"
+      },
+      "effectEN": "Deals full power and burns for a quarter of that per second for 2 s."
+    },
+    "H02": {
+      "id": "H02",
+      "key": "Nerion",
+      "es": "Nerion",
+      "en": "Nerion",
+      "effectES": "Daño p y empuje de hasta 8 studs según p/6. Ola desde el punto elegido.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Océano",
+      "abilities": {
+        "1": "Ola",
+        "3": "Empuje",
+        "5": "Remolino",
+        "10": "Marea alta",
+        "20": "Gran tsunami"
+      },
+      "effectEN": "Deals full power and pushes targets back by one sixth of its value, up to 8 units."
+    },
+    "H03": {
+      "id": "H03",
+      "key": "Cryon",
+      "es": "Cryon",
+      "en": "Cryon",
+      "effectES": "Daño p/2 y freno de 40% por 2 s. Definitiva inmoviliza 2 s a normales. Escarcha.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Hielo",
+      "abilities": {
+        "1": "Púa",
+        "3": "Freno",
+        "5": "Niebla",
+        "10": "Prisión",
+        "20": "Edad de hielo"
+      },
+      "effectEN": "Deals half power and slows by 40% for 2 s. The ultimate freezes ordinary foes."
+    },
+    "H04": {
+      "id": "H04",
+      "key": "Voltaris",
+      "es": "Voltaris",
+      "en": "Voltaris",
+      "effectES": "Daño p con saltos entre distintos blancos a factor 0,8. Arcos eléctricos.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Electricidad",
+      "abilities": {
+        "1": "Chispa",
+        "3": "Rebote",
+        "5": "Cadena",
+        "10": "Sobrecarga",
+        "20": "Tormenta infinita"
+      },
+      "effectEN": "Chains between targets, retaining 80% power per jump."
+    },
+    "H05": {
+      "id": "H05",
+      "key": "Sylvara",
+      "es": "Sylvara",
+      "en": "Sylvara",
+      "effectES": "Cura p a aliados. Cada segundo durante 3 s recuperan además 2 puntos. Raíces verdes.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Naturaleza",
+      "abilities": {
+        "1": "Espina",
+        "3": "Regeneración",
+        "5": "Raíces",
+        "10": "Polen",
+        "20": "Despertar del bosque"
+      },
+      "effectEN": "Heals allies at full power and restores another 2 per second for 3 s."
+    },
+    "H06": {
+      "id": "H06",
+      "key": "Aegor",
+      "es": "Aegor",
+      "en": "Aegor",
+      "effectES": "Escudo de p durante 5 s. Indicador muestra absorción disponible.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Protección",
+      "abilities": {
+        "1": "Disco",
+        "3": "Escudo",
+        "5": "Barrera",
+        "10": "Bastión",
+        "20": "Fortaleza celestial"
+      },
+      "effectEN": "Shields allies at full power for 5 s."
+    },
+    "H07": {
+      "id": "H07",
+      "key": "Astrion",
+      "es": "Astrion",
+      "en": "Astrion",
+      "effectES": "Atrae como máximo 6 studs hacia la proyección del centro en cada ruta y causa p de daño.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Gravedad",
+      "abilities": {
+        "1": "Órbita",
+        "3": "Agrupación",
+        "5": "Atracción",
+        "10": "Colapso",
+        "20": "Singularidad"
+      },
+      "effectEN": "Pulls enemies up to 6 units along their lane and deals full damage."
+    },
+    "H08": {
+      "id": "H08",
+      "key": "Chronar",
+      "es": "Chronar",
+      "en": "Chronar",
+      "effectES": "Retrocede p/5 studs. Definitiva detiene rivales ordinarios 2 s sin detener el reloj.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Tiempo",
+      "abilities": {
+        "1": "Pulso",
+        "3": "Retraso",
+        "5": "Pausa local",
+        "10": "Retorno",
+        "20": "Detención temporal"
+      },
+      "effectEN": "Rewinds by one fifth of power. The ultimate stops ordinary enemies for 2 s."
+    },
+    "H09": {
+      "id": "H09",
+      "key": "Umbryx",
+      "es": "Umbryx",
+      "en": "Umbryx",
+      "effectES": "Proyecta señuelo de 3 s que atrae hostigamiento y daña p al desaparecer.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Sombras",
+      "abilities": {
+        "1": "Sombra",
+        "3": "Señuelo",
+        "5": "Velo",
+        "10": "Espejismo",
+        "20": "Ejército espectral"
+      },
+      "effectEN": "Projects a decoy that deals damage when it fades after 3 s."
+    },
+    "H10": {
+      "id": "H10",
+      "key": "Solarya",
+      "es": "Solarya",
+      "en": "Solarya",
+      "effectES": "Revela 5 s y causa p a enemigos. Destello localizado sin tapar HUD.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Luz",
+      "abilities": {
+        "1": "Destello",
+        "3": "Revelación",
+        "5": "Faro",
+        "10": "Purificación",
+        "20": "Explosión solar"
+      },
+      "effectEN": "Reveals enemies for 5 s and deals full power."
+    },
+    "H11": {
+      "id": "H11",
+      "key": "Mechador",
+      "es": "Mechador",
+      "en": "Mechador",
+      "effectES": "Repara p a estructuras. Si no hay dañadas, un dron causa p a enemigos alcanzables.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Tecnología",
+      "abilities": {
+        "1": "Perno",
+        "3": "Reparación",
+        "5": "Dron",
+        "10": "Torre móvil",
+        "20": "Legión de robots"
+      },
+      "effectEN": "Repairs structures or deploys a drone when all are intact."
+    },
+    "H12": {
+      "id": "H12",
+      "key": "Drakoryn",
+      "es": "Drakoryn",
+      "en": "Drakoryn",
+      "effectES": "Daño p en línea ignorando 40% de armadura. Trayectoria de garra o aliento.",
+      "cost": 0,
+      "currency": "pearls",
+      "damage": 16,
+      "radius": 30,
+      "interval": 1.3,
+      "domainES": "Dragones",
+      "abilities": {
+        "1": "Garra",
+        "3": "Perforación",
+        "5": "Aliento",
+        "10": "Vuelo",
+        "20": "Despertar ancestral"
+      },
+      "effectEN": "Strikes in a line, ignoring 40% of armour."
+    }
+  },
+  "heroActives": {
+    "1": {
+      "energy": 10,
+      "cooldown": 8,
+      "targets": 1,
+      "radius": 8,
+      "power": 12
+    },
+    "5": {
+      "energy": 20,
+      "cooldown": 15,
+      "targets": 3,
+      "radius": 12,
+      "power": 24
+    },
+    "10": {
+      "energy": 30,
+      "cooldown": 25,
+      "targets": 5,
+      "radius": 16,
+      "power": 36
+    },
+    "20": {
+      "energy": 50,
+      "cooldown": 55,
+      "targets": 8,
+      "radius": 28,
+      "power": 60
+    }
+  },
+  "branchLimits": [
+    5,
+    2,
+    0
+  ]
+}

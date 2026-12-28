@@ -13,6 +13,13 @@
   "files": [
     {
       "kind": "folder",
+      "path": "Packages/CheeseCore/Sources/CheeseCore",
+      "target-membership": [
+        "CheeseGuardians"
+      ]
+    },
+    {
+      "kind": "folder",
       "path": "CheeseGuardiansUITests",
       "target-membership": [
         "CheeseGuardiansUITests"

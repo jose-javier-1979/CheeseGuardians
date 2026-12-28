@@ -4,10 +4,15 @@ import CGSpecCore
 do {
     let args = Array(CommandLine.arguments.dropFirst())
     guard args.count == 3, args[1] == "--root",
-          ["--validate-spec", "--generate"].contains(args[0]) else {
-        throw SpecError.invalid("Usage: cg-generator --validate-spec|--generate --root REPO")
+          ["--validate-spec", "--generate", "--generate-m1"].contains(args[0]) else {
+        throw SpecError.invalid("Usage: cg-generator --validate-spec|--generate|--generate-m1 --root REPO")
     }
     let root = URL(fileURLWithPath: args[2], isDirectory: true).standardizedFileURL.resolvingSymlinksInPath()
+    if args[0] == "--generate-m1" {
+        let output = try M1Generator.write(root: root)
+        print("CG_M1 generated \(output.lastPathComponent)")
+        exit(0)
+    }
     let sourceURL = root.appendingPathComponent(Spec.filename)
     guard (try? FileManager.default.destinationOfSymbolicLink(atPath: sourceURL.path)) == nil else {
         throw SpecError.invalid("Specification must not be a symlink.")
