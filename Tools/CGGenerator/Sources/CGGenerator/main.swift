@@ -30,6 +30,7 @@ do {
         print("CG_M0 validated schema \(spec.schemaVersion), milestone \(spec.authorizedMilestone ?? "none")")
     }
 } catch {
-    FileHandle.standardError.write(Data("CG_M0 ERROR: \(error.localizedDescription)\n".utf8))
+    let phase = CommandLine.arguments.contains("--generate-m1") ? "CG_M1" : "CG_M0"
+    FileHandle.standardError.write(Data("\(phase) ERROR: \(String(reflecting: error))\n".utf8))
     exit(1)
 }
