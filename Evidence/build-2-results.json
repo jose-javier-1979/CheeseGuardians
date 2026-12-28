@@ -1,0 +1,16 @@
+{
+  "build": 2,
+  "status": "failed",
+  "commit": "7e5520c80d77f1c754c7e045e666f2dc024677a7",
+  "sourceGeneration": "passed",
+  "compilation": "passed",
+  "buildForTestingSeconds": 10.5,
+  "buildTestsStageSeconds": 43.3,
+  "xcode": "27.3 (27C47)",
+  "macOS": "27.3.1 (26C91)",
+  "usage": "1m 5s",
+  "failure": "Running ci_pre_xcodebuild.sh script failed (exited with code 1)",
+  "testExecution": "not verified; action failed before results",
+  "remedyCommit": "cb0b780c2eee7080e0bf8dadb413156dbf733fe7",
+  "url": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/c461a6b9-6a75-4dc0-95d0-4d16872f4646/summary"
+}
