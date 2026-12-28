@@ -1,0 +1,24 @@
+{
+  "build": 2,
+  "sourceCommit": "7e5520c80d77f1c754c7e045e666f2dc024677a7",
+  "workflow": "CG Codegen Experiment",
+  "runID": "082A8E8C-296C-413B-9F18-E769EEA21866",
+  "logsURL": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/c461a6b9-6a75-4dc0-95d0-4d16872f4646/action/caf26a89-a3eb-4a55-a1ce-15e17dc2c8c4/logs",
+  "generation": "passed",
+  "buildForTesting": "passed",
+  "files": [
+    {
+      "path": "CheeseGuardians/CloudGeneratedRule.swift",
+      "sha256": "66182c719e74d4fe12b6786620e4ace8d7c7e748d7ddef8d6b18f9faad3b7f8d"
+    },
+    {
+      "path": "CheeseGuardiansTests/CloudGeneratedUnitTests.swift",
+      "sha256": "9cda46588b6f1e8b3901c9e01ef6c028880897915ce4bc36667d2bac3730b04e"
+    },
+    {
+      "path": "CheeseGuardiansUITests/CloudGeneratedUITests.swift",
+      "sha256": "41c0f5a980abd429cd3265e321c7dd08179fb43822305174de0f4fe39a67425e"
+    }
+  ],
+  "note": "Files recovered byte-for-byte from Apple build logs. CI hook scripts intentionally remain only on the experiment source branch so this output branch can build using recovered sources."
+}
