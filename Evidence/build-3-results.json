@@ -1,0 +1,57 @@
+{
+  "build": 3,
+  "status": "Succeeded",
+  "workflow": "CG Codegen Experiment",
+  "sourceCommit": "cb0b780c2eee7080e0bf8dadb413156dbf733fe7",
+  "sourceBranch": "experiment/xcode-cloud-codegen",
+  "runID": "3200F4C7-432C-48E6-8832-0C0D6DA4E38C",
+  "environment": {
+    "xcode": "27.3 (27C47)",
+    "macOS": "27.3.1 (26C91)",
+    "simulator": "iPhone 17 Pro (iOS 27.3)"
+  },
+  "timing": {
+    "queuedSeconds": 21,
+    "reportedDuration": "2m",
+    "reportedUsage": "2m",
+    "generationSeconds": 6,
+    "buildForTestingSeconds": 9.1,
+    "simulatorStageSeconds": 83.9,
+    "testWithoutBuildingSeconds": 56.5
+  },
+  "tests": [
+    {
+      "suite": "CloudGeneratedUnitTests",
+      "method": "testCollectCheese()",
+      "status": "Passed",
+      "seconds": 0.002,
+      "expected": "balance 2 + reward 3 = 5"
+    },
+    {
+      "suite": "CloudGeneratedUITests",
+      "method": "testCollectUpdatesVisibleBalance()",
+      "status": "Passed",
+      "seconds": 10.1,
+      "expected": "launch; initial Cheese: 2; tap Collect cheese; visible Cheese: 5; attach screenshot"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "artifacts": {
+    "nativeXCResultListed": true,
+    "individualXCResultSize": "113.8 kB",
+    "consolidatedXCResultSize": "110.6 kB",
+    "downloadAttempt": "timed out in browser; raw XCResult bytes and screenshot not independently inspected",
+    "url": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/4172df17-4907-4e48-b8a9-ab69cd23edf5/action/28a259df-1988-4651-bb05-38270457f2ea/artifacts"
+  },
+  "evidenceSource": "Manually transcribed from Apple App Store Connect tests and logs, not native XCResult binary",
+  "links": {
+    "summary": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/4172df17-4907-4e48-b8a9-ab69cd23edf5/summary",
+    "tests": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/4172df17-4907-4e48-b8a9-ab69cd23edf5/action/28a259df-1988-4651-bb05-38270457f2ea/results?status=all",
+    "logs": "https://appstoreconnect.apple.com/teams/155a5285-a1b1-4d4d-81fa-8c96d0512d19/xcode-cloud/products/9af38fba-9122-4f0b-b196-c759a29d2490/builds/4172df17-4907-4e48-b8a9-ab69cd23edf5/action/28a259df-1988-4651-bb05-38270457f2ea/logs"
+  },
+  "persistence": "Three generated Swift files were recovered byte-for-byte from Apple logs, verified by SHA256 and persisted through GitHub connector, not committed by Cloud itself."
+}
