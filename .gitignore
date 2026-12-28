@@ -6,3 +6,6 @@ build/
 xcuserdata/
 *.xcresult
 *.xcuserstate
+.cg-local/
+__pycache__/
+*.pyc
