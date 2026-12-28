@@ -1,4 +1,4 @@
-// Generated on Xcode Cloud. Run: 082A8E8C-296C-413B-9F18-E769EEA21866
+// Generated on Xcode Cloud. Run: 3200F4C7-432C-48E6-8832-0C0D6DA4E38C
 enum CloudGeneratedRule {
     static let initial = 2
     static let reward = 3
