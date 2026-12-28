@@ -2,23 +2,60 @@
   "default-configuration": "Release",
   "configurations": [
     "Debug",
-    "Release",
+    "Release"
   ],
   "localizations": {
     "development": "en",
     "supported": [
-      "Base",
-    ],
+      "Base"
+    ]
   },
   "files": [
-    { "kind": "folder", "path": "CheeseGuardians", "target-membership": [ "CheeseGuardians" ] },
+    {
+      "kind": "folder",
+      "path": "CheeseGuardiansUITests",
+      "target-membership": [
+        "CheeseGuardiansUITests"
+      ]
+    },
+    {
+      "kind": "folder",
+      "path": "CheeseGuardiansTests",
+      "target-membership": [
+        "CheeseGuardiansTests"
+      ]
+    },
+    {
+      "kind": "folder",
+      "path": "CheeseGuardians",
+      "target-membership": [
+        "CheeseGuardians"
+      ]
+    },
     {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/CheeseGuardians.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
-      ],
-    },
+        {
+          "path": "<PRODUCTS>/CheeseGuardians.app",
+          "id": "000000000000000000000120",
+          "type": "wrapper.application",
+          "index": false
+        },
+        {
+          "path": "<PRODUCTS>/CheeseGuardiansTests.xctest",
+          "id": "000000000000000000000121",
+          "type": "wrapper.cfbundle",
+          "index": false
+        },
+        {
+          "path": "<PRODUCTS>/CheeseGuardiansUITests.xctest",
+          "id": "000000000000000000000122",
+          "type": "wrapper.cfbundle",
+          "index": false
+        }
+      ]
+    }
   ],
   "targets": [
     {
@@ -29,7 +66,7 @@
       "build-phases": [
         "compile-sources",
         "frameworks",
-        "resources",
+        "resources"
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
@@ -65,9 +102,64 @@
         "SWIFT_EMIT_LOC_STRINGS": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
         "SWIFT_VERSION": "5.0",
-        "TARGETED_DEVICE_FAMILY": "1,2,7",
-      },
+        "TARGETED_DEVICE_FAMILY": "1,2,7"
+      }
     },
+    {
+      "name": "CheeseGuardiansTests",
+      "id": "000000000000000100000001",
+      "product": "Products/CheeseGuardiansTests.xctest",
+      "product-type": "bundle.unit-test",
+      "test-host-target": "CheeseGuardians",
+      "dependencies": [
+        "CheeseGuardians"
+      ],
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources"
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "DEVELOPMENT_TEAM": "R6RR6KZ9T4",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "PRODUCT_BUNDLE_IDENTIFIER": "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).CheeseGuardiansTests",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SDKROOT": "iphoneos",
+        "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator",
+        "SWIFT_VERSION": "5.0",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+        "BUNDLE_LOADER": "$(TEST_HOST)",
+        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/CheeseGuardians.app/CheeseGuardians"
+      }
+    },
+    {
+      "name": "CheeseGuardiansUITests",
+      "id": "000000000000000100000002",
+      "product": "Products/CheeseGuardiansUITests.xctest",
+      "product-type": "bundle.ui-testing",
+      "test-host-target": "CheeseGuardians",
+      "dependencies": [
+        "CheeseGuardians"
+      ],
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources"
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "DEVELOPMENT_TEAM": "R6RR6KZ9T4",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "PRODUCT_BUNDLE_IDENTIFIER": "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).CheeseGuardiansUITests",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SDKROOT": "iphoneos",
+        "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator",
+        "SWIFT_VERSION": "5.0",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+        "TEST_TARGET_NAME": "CheeseGuardians"
+      }
+    }
   ],
   "build-settings": {
     "ALWAYS_SEARCH_USER_PATHS": "NO",
@@ -115,7 +207,7 @@
     "GCC_OPTIMIZATION_LEVEL[config=Debug]": "0",
     "GCC_PREPROCESSOR_DEFINITIONS[config=Debug]": [
       "DEBUG=1",
-      "$(inherited)",
+      "$(inherited)"
     ],
     "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
     "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
@@ -137,8 +229,8 @@
     "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
     "TVOS_DEPLOYMENT_TARGET": "27.2",
     "WATCHOS_DEPLOYMENT_TARGET": "27.2",
-    "XROS_DEPLOYMENT_TARGET": "27.2",
+    "XROS_DEPLOYMENT_TARGET": "27.2"
   },
   "last-upgrade": "27.0",
-  "last-swift-update": "27.0",
+  "last-swift-update": "27.0"
 }

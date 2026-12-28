@@ -1,0 +1,30 @@
+import Foundation
+import CGSpecCore
+
+do {
+    let args = Array(CommandLine.arguments.dropFirst())
+    guard args.count == 3, args[1] == "--root",
+          ["--validate-spec", "--generate"].contains(args[0]) else {
+        throw SpecError.invalid("Usage: cg-generator --validate-spec|--generate --root REPO")
+    }
+    let root = URL(fileURLWithPath: args[2], isDirectory: true).standardizedFileURL.resolvingSymlinksInPath()
+    let sourceURL = root.appendingPathComponent(Spec.filename)
+    guard (try? FileManager.default.destinationOfSymbolicLink(atPath: sourceURL.path)) == nil else {
+        throw SpecError.invalid("Specification must not be a symlink.")
+    }
+    let data = try Data(contentsOf: sourceURL)
+    guard data.count <= 256 * 1024, let markdown = String(data: data, encoding: .utf8) else {
+        throw SpecError.invalid("Specification must be UTF-8 and at most 256 KiB.")
+    }
+    let spec = try Spec.parse(markdown)
+    if args[0] == "--generate" {
+        let code = try ContentGenerator.source(from: spec, input: data)
+        let file = try ContentGenerator.write(code, root: root)
+        print("CG_M0 generated \(file.lastPathComponent) from approved contract")
+    } else {
+        print("CG_M0 validated schema \(spec.schemaVersion), milestone \(spec.authorizedMilestone ?? "none")")
+    }
+} catch {
+    FileHandle.standardError.write(Data("CG_M0 ERROR: \(error.localizedDescription)\n".utf8))
+    exit(1)
+}

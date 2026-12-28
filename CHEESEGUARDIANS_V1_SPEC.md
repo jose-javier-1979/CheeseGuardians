@@ -1,7 +1,7 @@
 # CheeseGuardians — especificación de construcción V1
 
-**Revisión:** 1.0-draft · 28/12/2026  
-**Estado:** propuesta para aprobación; lista para alimentar un generador determinista, una vez implementado.  
+**Revisión:** 1.0-M0 · 28/12/2026  
+**Estado:** especificación aprobada por el titular. Autorizado únicamente M0; M1–M6 requieren sus propias validaciones.  
 **Repositorio:** `jose-javier-1979/CheeseGuardians` · base `main` / `ff624d9783bdfce87ff4fe1eb88a7ac5b6601d15`.  
 **Motor de ejecución y validación:** Xcode Cloud de Apple. Sin agentes Codex, sin llamadas a modelos de IA externos, sin API de pago y sin dependencias de generación de pago. No iniciar builds automáticos; cada ejecución de Apple consume sus propios minutos de cómputo, aunque estén incluidos en el plan del titular. Esta revisión documental no ejecuta builds ni modifica ajustes de App Store Connect.
 
@@ -230,14 +230,14 @@ Un `.md` aislado no es una orden ejecutable de Xcode Cloud. La configuración de
 
 ### Bloque único de configuración para el futuro parser
 
-Este bloque está deliberadamente limitado a valores comprobados y decisiones de planificación; no habilita implementación o ejecución automática. Un generador inicial debe leerlo y rechazar un hito distinto al autorizado. El Estado `draft` obliga a no iniciar CI hasta aprobación de alcance/recursos; después cambiar mediante commit autorizado a `approved` para el hito concreto. Los recuentos son **expectativas de validación de datos**, no tests aprobados.
+Este bloque está deliberadamente limitado a valores comprobados y decisiones de planificación; autoriza M0, pero no habilita ejecuciones automáticas. Un generador inicial debe leerlo y rechazar un hito distinto al autorizado. El Estado `draft` obliga a no iniciar CI hasta aprobación de alcance/recursos; después cambiar mediante commit autorizado a `approved` para el hito concreto. Los recuentos son **expectativas de validación de datos**, no tests aprobados.
 
 ```cg-spec
 {
   "schemaVersion": 1,
   "project": "CheeseGuardians",
-  "state": "draft",
-  "authorizedMilestone": null,
+  "state": "approved",
+  "authorizedMilestone": "M0",
   "baseCommit": "ff624d9783bdfce87ff4fe1eb88a7ac5b6601d15",
   "platformPriority": ["iOS", "macOS", "visionOS"],
   "minimumIOS": "27.2",
@@ -361,4 +361,4 @@ No comenzar M1 si no existe el acceso de Xcode Cloud a datos requeridos. Antes d
 - Apple: [RealityView](https://developer.apple.com/documentation/realitykit/realityview), [LowLevelMesh](https://developer.apple.com/documentation/realitykit/lowlevelmesh) — contenido 3D y opción de malla deformable.
 - Apple: [Core Haptics](https://developer.apple.com/documentation/corehaptics/chhapticengine), [Game Controller](https://developer.apple.com/documentation/gamecontroller), [XCTest](https://developer.apple.com/documentation/xctest) — soporte de hardware y validación.
 
-**Cierre de revisión:** Es un documento de especificación y plan operativo, no un generador ya instalado. No se ha compilado juego ni se ha consumido un build de Apple por redactarlo. M0 y posteriores únicamente se autorizan con una revisión del titular y cambio explícito del estado del bloque `cg-spec`.
+**Cierre de revisión:** Es un documento de especificación y plan operativo. La primera herramienta de generación se incorpora con M0; su compilación y ejecución en Apple deben validarse. No se ha compilado juego ni se ha consumido un build de Apple por redactarlo. El titular aprobó el documento y el inicio de generación M0 el 28/12/2026; los hitos posteriores mantienen sus gates.
