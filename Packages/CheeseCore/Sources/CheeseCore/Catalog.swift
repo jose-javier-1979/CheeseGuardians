@@ -120,7 +120,7 @@ public struct ArenaCatalog: Codable, Sendable {
     public let items: [String: ArenaItem]
     public let start: [String: Int]
     public let loadout: [String]
-    public let branchLimits: Int
+    public let branchLimits: [Int]
 }
 public struct UpgradeTransition: Codable, Identifiable, Sendable {
     public let id: String
